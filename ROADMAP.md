@@ -253,3 +253,6 @@ Implemented 2026-11-27: Pearlkeeper’s Treasury — arithmetic mean through equ
 Implemented 2026-11-28: Isotope Lantern Archive — same-element isotopes, proton identity and mass number.
 
 Implemented 2026-11-29: Hydraulic Gatehouse — Pascal’s principle and hydraulic force–distance trade-off.
+
+## Implemented — 2026-11-30: The Twin Garden Ledger / 雙園名冊
+Computing/mathematics: restore three collections using intersection, inclusive union and directional difference. Six saved journeys; Commonleaf / 共葉 sigil. Independent playable mission at `games/orion-sets/`.

@@ -255,3 +255,5 @@ Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-
 2026-11-28: [The Isotope Lantern Archive / 同位素燈檔案館](https://orion-lost-city.onrender.com/games/orion-isotopes/) — compare proton and neutron counts to identify isotopes; six saved journeys and the Kinship / 同源 sigil.
 
 2026-11-29: [The Hydraulic Gatehouse / 液壓閘樓](https://orion-lost-city.onrender.com/games/orion-hydraulics/) — hydraulic pressure, piston area and force–distance trade-off; six saved journeys and the Waterlift / 水舉 sigil.
+
+- [The Twin Garden Ledger / 雙園名冊](https://orion-lost-city.onrender.com/games/orion-sets/) — compare plant lists to discover intersection, union and difference; earn the Commonleaf / 共葉 sigil.
