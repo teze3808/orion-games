@@ -256,3 +256,6 @@ Implemented 2026-11-29: Hydraulic Gatehouse — Pascal’s principle and hydraul
 
 ## Implemented — 2026-11-30: The Twin Garden Ledger / 雙園名冊
 Computing/mathematics: restore three collections using intersection, inclusive union and directional difference. Six saved journeys; Commonleaf / 共葉 sigil. Independent playable mission at `games/orion-sets/`.
+
+## Implemented — 2026-12-01: The Starlight Archive / 星光檔案館
+Astronomy: spectral pattern matching through three independent observations. Synthetic patterns with explicit model limits; six saved journeys and Lightprint / 光紋 sigil. Playable at `games/orion-spectra/`.

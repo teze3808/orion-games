@@ -104,3 +104,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-11-29 | The Hydraulic Gatehouse / 液壓閘樓 | Engineering: hydraulics and force–distance trade-off | games/orion-hydraulics/ |
 
 | 2026-11-30 | The Twin Garden Ledger / 雙園名冊 | Computing/mathematics: intersection, union and difference | games/orion-sets/ |
+
+| 2026-12-01 | The Starlight Archive / 星光檔案館 | Astronomy: matching absorption and emission lines | games/orion-spectra/ |

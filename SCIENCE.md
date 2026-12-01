@@ -346,3 +346,10 @@ The enclosed incompressible-liquid model ignores friction, piston weight, leaks,
 Learning model: sets contain unique members; order is irrelevant. Intersection requires membership in both sets; union uses inclusive OR; A minus B retains A members absent from B. Reversing difference may change the answer. Three exact selections teach the operations with six fictional plant names. Garden membership is invented data, not a habitat or classification claim; generated scenery is decorative. No living specimens or physical experiment needed.
 
 Source checked 2026-11-30: [OpenStax, Contemporary Mathematics §1.4 Set Operations with Two Sets](https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets), including its Tech Check discussion of difference. Tests compare every selection with independent bitwise set operations.
+
+## Starlight Archive — 2026-12-01
+A spectrum separates light by wavelength. A gas can emit bright lines or absorb light at corresponding wavelengths; comparing line positions helps identify materials in distant objects. Sources checked 2026-12-01:
+- [NASA, Absorption and Emission Spectra of Various Elements](https://science.nasa.gov/asset/webb/absorption-and-emission-spectra-of-various-elements/).
+- [NASA, How Absorption and Emission Spectra Work](https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/).
+
+Model limits: eight invented ordered positions, no physical wavelength units or named elements. Each observation is an independent fictional single-gas record, not a changing real element. Ignore mixtures, temperature-dependent line strengths, Doppler shifts, broadening and noise. Uniform colored bins are a schematic, not a calibrated continuous spectrum. Numbered and textual line lists make color unnecessary. Require exact equality within this simplified model; real astronomical identification requires more evidence. Decorative telescope/prism artwork is not an optical apparatus diagram. No real equipment, gases or chemicals required.
