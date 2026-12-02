@@ -259,3 +259,6 @@ Computing/mathematics: restore three collections using intersection, inclusive u
 
 ## Implemented — 2026-12-01: The Starlight Archive / 星光檔案館
 Astronomy: spectral pattern matching through three independent observations. Synthetic patterns with explicit model limits; six saved journeys and Lightprint / 光紋 sigil. Playable at `games/orion-spectra/`.
+
+## Implemented — 2026-12-02: The Membrane Fountain / 薄膜泉庭
+Biology: osmosis and initial net water direction. Three concentration comparisons per journey, six persistent journeys; Waterpass / 透水 sigil. Playable at `games/orion-osmosis/`.

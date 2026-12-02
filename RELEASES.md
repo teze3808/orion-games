@@ -106,3 +106,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-11-30 | The Twin Garden Ledger / 雙園名冊 | Computing/mathematics: intersection, union and difference | games/orion-sets/ |
 
 | 2026-12-01 | The Starlight Archive / 星光檔案館 | Astronomy: matching absorption and emission lines | games/orion-spectra/ |
+
+| 2026-12-02 | The Membrane Fountain / 薄膜泉庭 | Biology: osmosis and net water movement | games/orion-osmosis/ |

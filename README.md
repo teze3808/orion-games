@@ -259,3 +259,5 @@ Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-
 - [The Twin Garden Ledger / 雙園名冊](https://orion-lost-city.onrender.com/games/orion-sets/) — compare plant lists to discover intersection, union and difference; earn the Commonleaf / 共葉 sigil.
 
 - [The Starlight Archive / 星光檔案館](https://orion-lost-city.onrender.com/games/orion-spectra/) — match absorption and emission line positions to earn the Lightprint / 光紋 sigil.
+
+- [The Membrane Fountain / 薄膜泉庭](https://orion-lost-city.onrender.com/games/orion-osmosis/) — predict water movement across a membrane and earn the Waterpass / 透水 sigil.
