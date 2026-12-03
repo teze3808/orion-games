@@ -261,3 +261,5 @@ Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-
 - [The Starlight Archive / 星光檔案館](https://orion-lost-city.onrender.com/games/orion-spectra/) — match absorption and emission line positions to earn the Lightprint / 光紋 sigil.
 
 - [The Membrane Fountain / 薄膜泉庭](https://orion-lost-city.onrender.com/games/orion-osmosis/) — predict water movement across a membrane and earn the Waterpass / 透水 sigil.
+
+- [The Mosaic Courtyard / 拼磚庭院](https://orion-lost-city.onrender.com/games/orion-area/) — discover area and perimeter by resizing tiled courtyards; earn the Tilebound / 磚界 sigil.

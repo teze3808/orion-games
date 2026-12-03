@@ -262,3 +262,6 @@ Astronomy: spectral pattern matching through three independent observations. Syn
 
 ## Implemented — 2026-12-02: The Membrane Fountain / 薄膜泉庭
 Biology: osmosis and initial net water direction. Three concentration comparisons per journey, six persistent journeys; Waterpass / 透水 sigil. Playable at `games/orion-osmosis/`.
+
+## Implemented — 2026-12-03: The Mosaic Courtyard / 拼磚庭院
+Mathematics: area versus perimeter, rectangular design with two constraints. Six persistent journeys, three courtyards and Tilebound / 磚界 sigil. Playable at `games/orion-area/`.
