@@ -265,3 +265,6 @@ Biology: osmosis and initial net water direction. Three concentration comparison
 
 ## Implemented — 2026-12-03: The Mosaic Courtyard / 拼磚庭院
 Mathematics: area versus perimeter, rectangular design with two constraints. Six persistent journeys, three courtyards and Tilebound / 磚界 sigil. Playable at `games/orion-area/`.
+
+## Implemented — 2026-12-04: The Amber Cargo Vault / 琥珀貨艙
+Physics: average density as mass per unit volume. Three cargo matches, six persistent journeys, Ambermass / 琥衡 sigil. Playable at `games/orion-density/`.
