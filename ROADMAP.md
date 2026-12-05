@@ -268,3 +268,6 @@ Mathematics: area versus perimeter, rectangular design with two constraints. Six
 
 ## Implemented — 2026-12-04: The Amber Cargo Vault / 琥珀貨艙
 Physics: average density as mass per unit volume. Three cargo matches, six persistent journeys, Ambermass / 琥衡 sigil. Playable at `games/orion-density/`.
+
+## Implemented — 2026-12-05: The Ion Lantern Chamber / 離子燈室
+Chemistry: proton/electron counts and net charge. Six persistent journeys cover neutral, positive and negative states; Chargeglow / 電輝 sigil. Playable at `games/orion-ions/`.

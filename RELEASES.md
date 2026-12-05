@@ -112,3 +112,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-03 | The Mosaic Courtyard / 拼磚庭院 | Mathematics: rectangular area and perimeter | games/orion-area/ |
 
 | 2026-12-04 | The Amber Cargo Vault / 琥珀貨艙 | Physics: density from mass and volume | games/orion-density/ |
+
+| 2026-12-05 | The Ion Lantern Chamber / 離子燈室 | Chemistry: ions and net electric charge | games/orion-ions/ |

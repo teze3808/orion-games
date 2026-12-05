@@ -265,3 +265,5 @@ Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-
 - [The Mosaic Courtyard / 拼磚庭院](https://orion-lost-city.onrender.com/games/orion-area/) — discover area and perimeter by resizing tiled courtyards; earn the Tilebound / 磚界 sigil.
 
 - [The Amber Cargo Vault / 琥珀貨艙](https://orion-lost-city.onrender.com/games/orion-density/) — compare mass and volume to match densities and earn the Ambermass / 琥衡 sigil.
+
+- [The Ion Lantern Chamber / 離子燈室](https://orion-lost-city.onrender.com/games/orion-ions/) — adjust electron counts to discover neutral atoms and ion charges; earn the Chargeglow / 電輝 sigil.
