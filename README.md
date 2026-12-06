@@ -267,3 +267,8 @@ Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-
 - [The Amber Cargo Vault / 琥珀貨艙](https://orion-lost-city.onrender.com/games/orion-density/) — compare mass and volume to match densities and earn the Ambermass / 琥衡 sigil.
 
 - [The Ion Lantern Chamber / 離子燈室](https://orion-lost-city.onrender.com/games/orion-ions/) — adjust electron counts to discover neutral atoms and ion charges; earn the Chargeglow / 電輝 sigil.
+
+## Twelve-Gate Observatory — 2026-12-06
+Mission/variant `modulo` (six saved journeys), sigil `returnstar` / Returnstar / 回星. Choose the final gate on a clockwise 0–11 ring. Three routes progress from no wrap to crossing zero, then two or more full circuits. Optional one-step walking provides evidence without automatically submitting an answer. All three correct destinations required. The ring represents cyclic addition, not astronomy or a real clock mechanism. Preserve bilingual hidden clues/discovery, saved non-repeating replay/reset and honest save recovery.
+
+Validation: all regression suites passed, including 216 destination choices checked against an independent step-by-step walking oracle, route progression, walking bounds, invalid inputs, hints, reward gates, replay and failed-save recovery. Isolated Chrome verified keyboard controls, walking, wrong/retry, both languages, completion discovery, saved hub sigil, replay/reload and full collection reset with changed questions. Actual artwork and layouts inspected at 390×844, 768×1024 and 1024×768; landscape overflow corrected. These are viewport checks, not physical iPad Safari tests.
