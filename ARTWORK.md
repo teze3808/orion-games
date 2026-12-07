@@ -373,3 +373,9 @@ Built-in ImageGen original artwork. Final asset: `dist/games/orion-modulo/observ
 
 Prompt:
 > Use case: illustration-story. Original realistic cinematic wide 2:1 artwork for a child-friendly treasure mystery, The Twelve-Gate Observatory. A magnificent circular brass astronomical mechanism on a stone pedestal in an ancient open-domed observatory, lapis inlays, intricate engraved metal, a small sapphire treasure chest centrally below it, distant mountains and deep blue stars. Moonlight and warm amber lanterns, believable stone, brass and glass, rich depth, welcoming wonder. Central focal mechanism and chest survive mobile crop. Decorative environment only, not a scientific diagram. No text, numbers, letters, UI, watermark or people.
+
+## Sunstone Engine Hall — 2026-12-07
+Original built-in ImageGen artwork, optimized to `dist/games/orion-efficiency/engines.jpg` (1440×720, JPEG quality 85). Top scene uses contain framing; coherent darkened background uses the same image. Engines and central chest remain visible at phone and tablet widths. Numerical energy diagrams are separate from the decorative fantasy machinery.
+
+Prompt:
+> Use case: illustration-story. Original cinematic realistic wide 2:1 artwork for a welcoming child-friendly treasure mystery, the Sunstone Engine Hall. An ancient sunlit engineering hall with three exquisite brass-and-amber fantasy engines on a carved stone bench, small flywheels, polished copper pipes, glowing amber crystals, a central ornate golden treasure chest. Tall arched windows reveal a lush lost city in dawn light. Believable aged stone, brushed metal, glass, rich depth, warm sunbeams and soft teal shadows. Main engines and chest centered to survive mobile framing. Decorative fantasy machinery, not a working construction plan. No people, text, labels, numbers, diagrams, UI or watermark.

@@ -116,3 +116,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-05 | The Ion Lantern Chamber / 離子燈室 | Chemistry: ions and net electric charge | games/orion-ions/ |
 
 | 2026-12-06 | The Twelve-Gate Observatory / 十二門天文臺 | Mathematics: modular arithmetic and cyclic addition | games/orion-modulo/ |
+
+| 2026-12-07 | The Sunstone Engine Hall / 日晶動力廳 | Engineering: energy efficiency and conservation | games/orion-efficiency/ |

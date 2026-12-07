@@ -273,3 +273,5 @@ Physics: average density as mass per unit volume. Three cargo matches, six persi
 Chemistry: proton/electron counts and net charge. Six persistent journeys cover neutral, positive and negative states; Chargeglow / 電輝 sigil. Playable at `games/orion-ions/`.
 
 2026-12-06: Released The Twelve-Gate Observatory / 十二門天文臺 — cyclic addition modulo 12; three progressively longer ring journeys, six saved variants and Returnstar / 回星 sigil.
+
+2026-12-07: Released The Sunstone Engine Hall / 日晶動力廳 — compare useful/input energy shares, six saved three-trial journeys and Sunwork / 日功 sigil.
