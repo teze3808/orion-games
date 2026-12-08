@@ -275,3 +275,5 @@ Chemistry: proton/electron counts and net charge. Six persistent journeys cover 
 2026-12-06: Released The Twelve-Gate Observatory / 十二門天文臺 — cyclic addition modulo 12; three progressively longer ring journeys, six saved variants and Returnstar / 回星 sigil.
 
 2026-12-07: Released The Sunstone Engine Hall / 日晶動力廳 — compare useful/input energy shares, six saved three-trial journeys and Sunwork / 日功 sigil.
+
+2026-12-08: Released The Starlight Booking Desk / 星光預約臺 — insert fixed-duration observations without overlaps; six saved journeys and Star Appointment / 星約 sigil.

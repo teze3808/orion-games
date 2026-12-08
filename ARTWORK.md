@@ -379,3 +379,9 @@ Original built-in ImageGen artwork, optimized to `dist/games/orion-efficiency/en
 
 Prompt:
 > Use case: illustration-story. Original cinematic realistic wide 2:1 artwork for a welcoming child-friendly treasure mystery, the Sunstone Engine Hall. An ancient sunlit engineering hall with three exquisite brass-and-amber fantasy engines on a carved stone bench, small flywheels, polished copper pipes, glowing amber crystals, a central ornate golden treasure chest. Tall arched windows reveal a lush lost city in dawn light. Believable aged stone, brushed metal, glass, rich depth, warm sunbeams and soft teal shadows. Main engines and chest centered to survive mobile framing. Decorative fantasy machinery, not a working construction plan. No people, text, labels, numbers, diagrams, UI or watermark.
+
+## Starlight Booking Desk — 2026-12-08
+Original built-in ImageGen image optimized to `dist/games/orion-scheduling/desk.jpg` (1440×720 JPEG quality 85). Integrated as top scene and darkened coherent background. Desktop/tablet contain framing and phone framing preserve the telescope, desk and chest. The time diagram is separate functional UI; artwork supplies no scheduling data.
+
+Prompt:
+> Use case: illustration-story. Original realistic cinematic wide 2:1 artwork for a welcoming child-friendly treasure mystery: The Starlight Booking Desk. A magnificent ancient observatory terrace with a polished brass telescope centrally behind an elegant carved walnut booking desk, blank parchment scrolls, small blue crystal markers, a silver star-inlaid treasure chest. Open arched stone walls frame a deep blue night sky and distant tranquil mountains. Believable brass, wood grain, parchment and aged stone. Moonlit silver and warm amber lantern illumination, atmospheric depth, rich detailed materials. Main telescope, desk and chest centered for phone crops. Decorative fantasy scene only. No people, text, numerals, labels, UI, watermark or diagrams.
