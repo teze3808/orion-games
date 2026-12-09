@@ -277,3 +277,5 @@ Chemistry: proton/electron counts and net charge. Six persistent journeys cover 
 2026-12-07: Released The Sunstone Engine Hall / 日晶動力廳 — compare useful/input energy shares, six saved three-trial journeys and Sunwork / 日功 sigil.
 
 2026-12-08: Released The Starlight Booking Desk / 星光預約臺 — insert fixed-duration observations without overlaps; six saved journeys and Star Appointment / 星約 sigil.
+
+2026-12-09: Released The Moonfern Survey / 月蕨調查庭 — population estimates from equal-area samples, six saved journeys and Fieldwisdom / 田察 sigil.
