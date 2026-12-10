@@ -279,3 +279,7 @@ Chemistry: proton/electron counts and net charge. Six persistent journeys cover 
 2026-12-08: Released The Starlight Booking Desk / 星光預約臺 — insert fixed-duration observations without overlaps; six saved journeys and Star Appointment / 星約 sigil.
 
 2026-12-09: Released The Moonfern Survey / 月蕨調查庭 — population estimates from equal-area samples, six saved journeys and Fieldwisdom / 田察 sigil.
+
+
+## Released 2026-12-10 — The Cloudglass Chamber / 雲晶氣室
+Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas pressure locks, six saved journeys, original cinematic glass-and-brass chamber artwork. Playable at `games/orion-boyle/`; validation and model limits in PROJECT.md and SCIENCE.md.

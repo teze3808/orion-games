@@ -122,3 +122,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-08 | The Starlight Booking Desk / 星光預約臺 | Computing: interval overlap and scheduling | games/orion-scheduling/ |
 
 | 2026-12-09 | The Moonfern Survey / 月蕨調查庭 | Biology: quadrat sampling and population estimates | games/orion-quadrats/ |
+
+| 2026-12-10 | The Cloudglass Chamber / 雲晶氣室 | Chemistry: Boyle’s law, gas pressure and volume | games/orion-boyle/ |
