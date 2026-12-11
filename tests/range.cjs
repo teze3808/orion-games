@@ -1,0 +1,16 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const els=new Map(),storage=new Map(),events={};let blocked=false;
+function el(id){if(!els.has(id))els.set(id,{style:{},classList:{toggle(){}},setAttribute(){},focus(){},parentElement:{classList:{toggle(){}}},querySelector(){return{focus(){}}}});return els.get(id)}
+const c={document:{getElementById:el},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>{if(blocked)throw Error('blocked');storage.set(k,v)}},addEventListener:(k,f)=>events[k]=f,OrionI18n:{t:a=>a,apply(){}}};c.window=c;vm.createContext(c);
+for(const f of ['dist/shared/progress.js','dist/games/orion-range/game.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+const run=s=>vm.runInContext(s,c);
+
+
+
+const oracle=q=>Math.max(...q.flatMap(a=>q.map(b=>Math.abs(a-b))));
+let attempts=0;const journeys=new Set();for(let v=0;v<6;v++){const journey=[];for(let st=0;st<3;st++){run(`variant=${v};stage=${st};resetPanel()`);const q=Array.from(run('challenge()'));journey.push(q);let wins=0;for(let n=0;n<=30;n++){run(`solved=false;setSpread(${n})`);el('check').onclick();assert.equal(run('solved'),n===oracle(q));wins+=run('solved');attempts++;}assert.equal(wins,1);assert.equal(oracle(q),oracle(q.map(x=>x+5)));assert.equal(oracle(q),oracle([...q].reverse()));assert.equal(oracle(q),oracle([...q,...q]));if(st===1)assert(q.some(x=>x<0)&&q.some(x=>x>0));if(st===2)assert(oracle(q)>oracle(q.slice(0,-1)));}journeys.add(JSON.stringify(journey));}assert.equal(journeys.size,6);
+run('variant=0;stage=0;resetPanel()');for(const n of [-1,31,1.5,NaN])run(`setSpread(${n})`);assert.equal(run('spread'),0);const original=run('JSON.stringify(challenge())');el('order').onclick();assert.equal(run('ordered'),true);assert.equal(run('JSON.stringify(challenge())'),original);el('hint').onclick();el('hint').onclick();assert.equal(run('hintDepth'),2);el('close').onclick();assert.equal(el('clues').hidden,true);run('setSpread(5)');el('reset').onclick();assert.equal(run('spread'),0);assert.equal(run('hintDepth'),0);assert.equal(run('ordered'),false);
+run('OrionProgress.reset();variant=0;stage=0;resetPanel()');for(let st=0;st<3;st++){run(`setSpread(${oracle(Array.from(run('challenge()')))})`);el('check').onclick();assert.equal(run('solved'),true);if(st<2){assert.equal(run("OrionProgress.has('frostspan')"),false);el('next').onclick();}}
+assert.equal(run("OrionProgress.has('frostspan')"),true);el('check').onclick();assert.equal(run("OrionProgress.read().sigils.filter(x=>x==='frostspan').length"),1);blocked=true;el('retrySave').onclick();assert.equal(run('saveFailed'),true);blocked=false;el('retrySave').onclick();assert.equal(run('saveFailed'),false);const before=run('variant');el('replay').onclick();assert.notEqual(run('variant'),before);assert.equal(run("OrionProgress.has('frostspan')"),true);
+run("OrionProgress.earn('future-sigil')");blocked=true;el('replay').onclick();assert.equal(run("OrionProgress.has('future-sigil')"),true);blocked=false;
+console.log('PASS '+attempts+' proposed ranges, independent pairwise-distance oracle, negative values, outliers, translation/order/repetition invariants, six journeys, bounds, hints, rewards, replay and save recovery.');

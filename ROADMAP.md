@@ -283,3 +283,6 @@ Chemistry: proton/electron counts and net charge. Six persistent journeys cover 
 
 ## Released 2026-12-10 — The Cloudglass Chamber / 雲晶氣室
 Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas pressure locks, six saved journeys, original cinematic glass-and-brass chamber artwork. Playable at `games/orion-boyle/`; validation and model limits in PROJECT.md and SCIENCE.md.
+
+
+2026-12-11: Released The Frostwatch Ledger / 霜望紀錄冊 — range of data, readings across zero and outlier influence; six saved journeys and Frostspan / 霜距 sigil.
