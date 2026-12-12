@@ -126,3 +126,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-10 | The Cloudglass Chamber / 雲晶氣室 | Chemistry: Boyle’s law, gas pressure and volume | games/orion-boyle/ |
 
 | 2026-12-11 | The Frostwatch Ledger / 霜望紀錄冊 | Mathematics: range, negative values and spread | games/orion-range/ |
+
+| 2026-12-12 | The Starthread Relay / 星線中繼站 | Computing: Hamming distance and bit differences | games/orion-hamming/ |
