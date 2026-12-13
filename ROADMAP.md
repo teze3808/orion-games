@@ -288,3 +288,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-11: Released The Frostwatch Ledger / 霜望紀錄冊 — range of data, readings across zero and outlier influence; six saved journeys and Frostspan / 霜距 sigil.
 
 2026-12-12: Released The Starthread Relay / 星線中繼站 — differing bit positions and Hamming distance, six saved journeys, Starthread / 星線 sigil.
+
+2026-12-13: Released The Rainkeeper’s Cistern / 雨守者的蓄水池 — water budgets, storage and evaporation; six saved journeys and Waterledger / 水帳 sigil.
