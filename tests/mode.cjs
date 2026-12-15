@@ -1,0 +1,18 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const els=new Map(),storage=new Map(),events={};let blocked=false;
+function el(id){if(!els.has(id))els.set(id,{style:{},classList:{toggle(){}},setAttribute(){},focus(){},parentElement:{classList:{toggle(){}}},querySelector(){return{focus(){}}}});return els.get(id)}
+const c={document:{getElementById:el},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>{if(blocked)throw Error('blocked');storage.set(k,v)}},addEventListener:(k,f)=>events[k]=f,OrionI18n:{t:a=>a,apply(){}}};c.window=c;vm.createContext(c);
+for(const f of ['dist/shared/progress.js','dist/games/orion-mode/game.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+const run=s=>vm.runInContext(s,c);
+
+
+
+function expected(q){const bins=[[],[],[],[]];q.forEach(x=>bins[x].push(x));return bins.map((_,i)=>i).filter(i=>bins.every(b=>bins[i].length>=b.length));}
+let attempts=0;const journeys=new Set();for(let v=0;v<6;v++){const journey=[];for(let st=0;st<3;st++){run(`variant=${v};stage=${st};resetPanel()`);const q=Array.from(run('challenge()'));journey.push(q);let wins=0;const a=expected(q);assert.equal(a.length,st+1);assert.deepEqual(a,expected([...q].reverse()));for(let mask=0;mask<16;mask++){const chosen=[0,1,2,3].filter(i=>mask&(1<<i));run(`solved=false;selected=${JSON.stringify(chosen)}`);el('check').onclick();assert.equal(run('solved'),JSON.stringify(chosen)===JSON.stringify(a));wins+=run('solved');attempts++;}assert.equal(wins,1);}journeys.add(JSON.stringify(journey));}assert.equal(journeys.size,6);
+run('variant=0;stage=0;resetPanel()');for(const n of [-1,4,1.5,NaN])run(`choose(${n})`);assert.equal(run('selected.length'),0);run('choose(0);choose(0)');assert.equal(run('selected.length'),0);el('hint').onclick();el('hint').onclick();assert.equal(run('hintDepth'),2);el('close').onclick();assert.equal(el('clues').hidden,true);el('reset').onclick();assert.equal(run('hintDepth'),0);run('selected=[0,0]');assert.equal(run('matches()'),false);
+run('resetPanel();choose(0)');const order=run('JSON.stringify(challenge())');el('group').onclick();assert.equal(run('grouped'),true);assert.equal(run('JSON.stringify(challenge())'),order);assert.equal(run('selected[0]'),0);events['orion-language']();assert.equal(run('selected[0]'),0);
+run('OrionProgress.reset();variant=0;stage=0;resetPanel()');for(let st=0;st<3;st++){for(const i of expected(Array.from(run('challenge()'))))run(`choose(${i})`);el('check').onclick();assert.equal(run('solved'),true);if(st<2){assert.equal(run("OrionProgress.has('shellvoice')"),false);el('next').onclick();}}
+assert.equal(run("OrionProgress.has('shellvoice')"),true);el('check').onclick();assert.equal(run("OrionProgress.read().sigils.filter(x=>x==='shellvoice').length"),1);
+run('OrionProgress.reset();variant=0;stage=2;resetPanel()');for(const i of expected(Array.from(run('challenge()'))))run(`choose(${i})`);blocked=true;el('check').onclick();assert.equal(run('saveFailed'),true);assert.equal(run("OrionProgress.has('shellvoice')"),false);blocked=false;el('retrySave').onclick();assert.equal(run('saveFailed'),false);assert.equal(run("OrionProgress.has('shellvoice')"),true);
+const before=run('variant');el('replay').onclick();assert.notEqual(run('variant'),before);assert.equal(run("OrionProgress.has('shellvoice')"),true);run('choose(0);OrionProgress.reset()');events.storage({key:'orion-expedition-progress-v1'});assert.equal(run('stage'),0);assert.equal(run('selected.length'),0);assert.equal(el('clues').hidden,true);
+console.log('PASS '+attempts+' selections, independent category-bin oracle, one/two/three modes, order invariance, six journeys, invalid/duplicate choices, grouping, hints, reward gates, replay/reset and blocked-first-save recovery.');

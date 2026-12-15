@@ -132,3 +132,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-13 | The Rainkeeper’s Cistern / 雨守者的蓄水池 | Environmental science: water budgets and storage | games/orion-budget/ |
 
 | 2026-12-14 | The Copperlight Workshop / 銅光工坊 | Physics: Ohm’s law, current and resistance | games/orion-ohm/ |
+
+| 2026-12-15 | The Shellsong Archive / 貝歌檔案館 | Mathematics: mode, frequency and ties | games/orion-mode/ |
