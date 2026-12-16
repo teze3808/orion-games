@@ -294,3 +294,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-14: Released The Copperlight Workshop / 銅光工坊 — ideal ohmic resistance and current; six saved journeys and Copperflow / 銅流 sigil.
 
 2026-12-15: Released The Shellsong Archive / 貝歌檔案館 — modes of categorical records, including ties; six saved journeys and Shellvoice / 貝語 sigil.
+
+2026-12-16: Released The Lanternwing Survey / 燈翼調查所 — mark–recapture population estimation; six saved journeys and Returnlight / 歸光 sigil.

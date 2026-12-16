@@ -134,3 +134,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-14 | The Copperlight Workshop / 銅光工坊 | Physics: Ohm’s law, current and resistance | games/orion-ohm/ |
 
 | 2026-12-15 | The Shellsong Archive / 貝歌檔案館 | Mathematics: mode, frequency and ties | games/orion-mode/ |
+
+| 2026-12-16 | The Lanternwing Survey / 燈翼調查所 | Biology: mark–recapture population estimates | games/orion-recapture/ |
