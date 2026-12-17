@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and eighty-seven missions are implemented, including The Lanternwing Survey. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and eighty-eight missions are implemented, including The Starfall Clock. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -644,3 +644,9 @@ Validation: all regression suites passed. New tests cover all 288 selections usi
 Mission/variant `recapture` (six saved journeys), sigil `returnlight` / Returnlight / 歸光. Read two samples from each of three independent fictional gardens and restore the simple Lincoln–Petersen estimate, M × C / R. M is initially marked and released; C is everyone in the second sample; R is its marked subset. All three calculated estimates required, without claiming a true census. Six journeys vary M, while stages change the observed proportions. Marks and insects are virtual; the art is not data. Preserve bilingual hidden clues/discovery, saved non-repeating replay/reset and honest reward-save recovery.
 
 Validation: all regression suites passed. New coverage checks 2,178 proposed estimates against an independent proportion oracle, record feasibility, unique solutions, six journeys, invalid values, hidden hints, language-preserved input, all-stage rewards, reset synchronization and blocked-first-save recovery. Isolated Chrome verified keyboard input, wrong/retry, both languages, full completion, discovery, saved hub reward, replay/reload and full collection reset. Actual artwork and layouts inspected at 390×844, 768×1024 and 1024×768 without horizontal overflow or console errors. These viewport checks are not physical iPad Safari tests.
+
+
+## The Starfall Clock / 星影鐘 — 2026-12-17
+In games/orion-transit/ players tune the days per orbit and predict the next dip for three stars. The last record has one missing observation. Both settings must match for all three rings to earn Starbeat / 星律 (starbeat). Six saved transit variants change the periods. The live tick list starts at the first dip.
+
+All regression suites passed, including 6,480 dial pairs compared against generated tick sequences. Chrome checks covered bilingual play, hidden hints, retries, keyboard controls, discovery, saved rewards, replay, reload and collection reset at phone and tablet viewport sizes.
