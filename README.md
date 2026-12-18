@@ -335,3 +335,5 @@ Validation: all regression suites passed. New coverage checks 2,178 proposed est
 In games/orion-transit/ players tune the days per orbit and predict the next dip for three stars. The last record has one missing observation. Both settings must match for all three rings to earn Starbeat / 星律 (starbeat). Six saved transit variants change the periods. The live tick list starts at the first dip.
 
 All regression suites passed, including 6,480 dial pairs compared against generated tick sequences. Chrome checks covered bilingual play, hidden hints, retries, keyboard controls, discovery, saved rewards, replay, reload and collection reset at phone and tablet viewport sizes.
+
+2026-12-18 — [The Glasswing Bazaar / 琉璃蝶市集](dist/games/orion-colouring/) teaches graph colouring through three lantern puzzles.

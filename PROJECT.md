@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and eighty-eight missions are implemented, including The Starfall Clock. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and eighty-nine missions are implemented, including The Glasswing Bazaar. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -650,3 +650,7 @@ Validation: all regression suites passed. New coverage checks 2,178 proposed est
 In games/orion-transit/ players tune the days per orbit and predict the next dip for three stars. The last record has one missing observation. Both settings must match for all three rings to earn Starbeat / 星律 (starbeat). Six saved transit variants change the periods. The live tick list starts at the first dip.
 
 All regression suites passed, including 6,480 dial pairs compared against generated tick sequences. Chrome checks covered bilingual play, hidden hints, retries, keyboard controls, discovery, saved rewards, replay, reload and collection reset at phone and tablet viewport sizes.
+
+## 2026-12-18 — The Glasswing Bazaar / 琉璃蝶市集
+
+Mission colouring has six saved rotations. Find a proper vertex colouring on a path, a cycle with a triangle and a triangulated hexagon. Only a fully lit board with unequal endpoints on every edge passes. Solve all three to earn glasswing (Glasswing / 蝶光). Symbols and written conflict pairs duplicate colour cues. Run node tests/colouring.cjs to check every assignment and save recovery.

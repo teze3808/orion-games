@@ -444,3 +444,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 
 ## The Starfall Clock — 2026-12-17
 [NASA’s transit explanation](https://science.nasa.gov/exoplanets/whats-a-transit/) describes how a planet crossing a star blocks a little light. We assume a single planet crosses once each orbit at a constant interval. Consecutive dips give the period. Missing one doubles the observed gap. A broken line marks missing data. The three invented curves exaggerate dimming and use whole days, schematic shapes and perfect timing. Real signals can include noise and other causes of dimming. Only timing is scored.
+
+## 2026-12-18 — The Glasswing Bazaar / 琉璃蝶市集
+
+[Oscar Levin, Discrete Mathematics, Coloring](https://discrete.openmathbooks.org/pdfs/discrete-text-sp2013.pdf#page=43) defines proper vertex colouring. A cord represents an undirected edge. Triangle vertices are pairwise adjacent and require three distinct colours. Every proper colouring within the given palette works. The puzzle omits colour minimisation. In the timetable analogy a club meets once for one whole slot and a shared member requires different slots. The chest and lights are fictional.

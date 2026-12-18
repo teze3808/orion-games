@@ -298,3 +298,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-16: Released The Lanternwing Survey / 燈翼調查所 — mark–recapture population estimation; six saved journeys and Returnlight / 歸光 sigil.
 
 2026-12-17 — The Starfall Clock / 星影鐘 is playable. Predict planetary transits to recover Starbeat / 星律.
+
+2026-12-18 — The Glasswing Bazaar / 琉璃蝶市集 is playable. Colour connected lanterns to earn Glasswing / 蝶光.
