@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Tremor Vault</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261219"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="seismic"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Tremor Vault" data-zh="震波寶庫"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="Under the bazaar, the fox finds a brass recorder on a crystal chest. Its three locks hold records of old earthquakes. Sort the stations to uncover the city’s underground map." data-zh="小狐狸在市集地底找到一個水晶寶箱，上面有一部黃銅地震儀。三道鎖保存了昔日的地震紀錄。排列測站，找出古城的地下地圖。"></p></details></div>
+<div class="scene"><img src="vault.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 id="stageTitle"></h2>
+<p data-en="Tap stations from nearest to farthest from the quake source. Each clock started separately. Tap again to remove." data-zh="由最接近震源到最遠，依次輕按測站。各站獨立開始計時。再按一次可取消選取。"></p>
+<div id="records"><button id="station0"></button><button id="station1"></button><button id="station2"></button><button id="station3"></button><button id="station4"></button></div></section>
+<section><h2 data-en="Near → Far" data-zh="近 → 遠"></h2>
+<p id="order" role="status"></p>
+<button id="reset" data-en="Clear order" data-zh="清除次序"></button>
+<details><summary data-en="About the records" data-zh="關於紀錄"></summary>
+<p data-en="Each set models one quake in uniform rock. P waves travel faster than S waves. The strips show arrival times in seconds, with the same scale and no noise." data-zh="每組模擬紀錄來自同一次地震，假設岩石均勻。P 波比 S 波快。各時間軸的刻度相同，以秒顯示到達時間，略去雜訊。"></p></details>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Test order" data-zh="驗證次序"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next record →" data-zh="下一組紀錄 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="〽 The Earthbeat Sigil" data-zh="〽 地脈符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New records" data-zh="新紀錄"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261219-seismic"></script><script src="../../shared/discovery.js?v=20261219-seismic"></script><script src="game.js?v=20261219"></script></body></html>

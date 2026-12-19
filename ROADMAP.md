@@ -300,3 +300,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-17 — The Starfall Clock / 星影鐘 is playable. Predict planetary transits to recover Starbeat / 星律.
 
 2026-12-18 — The Glasswing Bazaar / 琉璃蝶市集 is playable. Colour connected lanterns to earn Glasswing / 蝶光.
+
+2026-12-19 — The Tremor Vault / 震波寶庫 is playable. Rank stations by distance to recover Earthbeat / 地脈.

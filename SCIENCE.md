@@ -448,3 +448,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-18 — The Glasswing Bazaar / 琉璃蝶市集
 
 [Oscar Levin, Discrete Mathematics, Coloring](https://discrete.openmathbooks.org/pdfs/discrete-text-sp2013.pdf#page=43) defines proper vertex colouring. A cord represents an undirected edge. Triangle vertices are pairwise adjacent and require three distinct colours. Every proper colouring within the given palette works. The puzzle omits colour minimisation. In the timetable analogy a club meets once for one whole slot and a shared member requires different slots. The chest and lights are fictional.
+
+## 2026-12-19 — The Tremor Vault / 震波寶庫
+
+[USGS, The Science of Earthquakes](https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes) explains how P waves outrun S waves. With constant speeds and a shared straight path of length d, the delay is d × (1/vS − 1/vP). Independent clock offsets cancel within each record. Each set represents a single fictional quake in uniform rock with exact whole-second arrivals. Real paths and speeds vary. The exercise ranks source distances only. A single delay cannot give direction or magnitude. The brass instrument and locks are decorative.
