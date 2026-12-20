@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and ninety missions are implemented, including The Tremor Vault. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and ninety-one missions are implemented, including The Jade Skyship. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -658,3 +658,7 @@ Mission colouring has six saved rotations. Find a proper vertex colouring on a p
 ## 2026-12-19 — The Tremor Vault / 震波寶庫
 
 Mission seismic has six saved variants. Compare S–P intervals to rank three, four and five stations by increasing source distance. Require each station exactly once in ascending gap order on all three records to earn earthbeat (Earthbeat / 地脈). Run node tests/seismic.cjs to check 900 permutations, invalid input, reward gating and save recovery.
+
+## 2026-12-20 — The Jade Skyship / 翡翠飛船
+
+Mission volume has six saved journeys. Adjust height, then width and height, then all three internal dimensions. Accept every allowed exact volume on each of three holds to earn jadeflight (Jadeflight / 翠羽). Run node tests/volume.cjs for all 2,250 settings, reward gating and save recovery.

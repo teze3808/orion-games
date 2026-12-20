@@ -142,3 +142,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-18 | The Glasswing Bazaar / 琉璃蝶市集 | Computing · Graph colouring | games/orion-colouring/ |
 
 | 2026-12-19 | The Tremor Vault / 震波寶庫 | Earth science · Seismic wave arrival times | games/orion-seismic/ |
+
+| 2026-12-20 | The Jade Skyship / 翡翠飛船 | Mathematics · Volume in unit cubes | games/orion-volume/ |

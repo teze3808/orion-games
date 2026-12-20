@@ -339,3 +339,5 @@ All regression suites passed, including 6,480 dial pairs compared against genera
 2026-12-18 — [The Glasswing Bazaar / 琉璃蝶市集](dist/games/orion-colouring/) teaches graph colouring through three lantern puzzles.
 
 2026-12-19 — [The Tremor Vault / 震波寶庫](dist/games/orion-seismic/) teaches earthquake distance through P and S arrival times.
+
+2026-12-20 — [The Jade Skyship / 翡翠飛船](dist/games/orion-volume/) explores volume by packing layers of unit cubes.

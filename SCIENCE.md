@@ -452,3 +452,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-19 — The Tremor Vault / 震波寶庫
 
 [USGS, The Science of Earthquakes](https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes) explains how P waves outrun S waves. With constant speeds and a shared straight path of length d, the delay is d × (1/vS − 1/vP). Independent clock offsets cancel within each record. Each set represents a single fictional quake in uniform rock with exact whole-second arrivals. Real paths and speeds vary. The exercise ranks source distances only. A single delay cannot give direction or magnitude. The brass instrument and locks are decorative.
+
+## 2026-12-20 — The Jade Skyship / 翡翠飛船
+
+[Illustrative Mathematics, Using Volume to Understand the Associative Property of Multiplication](https://tasks.illustrativemathematics.org/content-standards/MD/5/C/5/tasks/1655). Each full layer holds length × width unit cubes. Multiplying by height counts all layers including hidden cubes. Internal dimensions are whole units, with no packing gaps or padding. The diagram shows only visible faces. The story artwork is decorative.
