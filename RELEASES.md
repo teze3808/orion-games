@@ -144,3 +144,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-19 | The Tremor Vault / 震波寶庫 | Earth science · Seismic wave arrival times | games/orion-seismic/ |
 
 | 2026-12-20 | The Jade Skyship / 翡翠飛船 | Mathematics · Volume in unit cubes | games/orion-volume/ |
+
+| 2026-12-21 | The Saltglass Shrine / 鹽晶神殿 | Chemistry · Ionic formula ratios | games/orion-salts/ |

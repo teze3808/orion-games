@@ -456,3 +456,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-20 — The Jade Skyship / 翡翠飛船
 
 [Illustrative Mathematics, Using Volume to Understand the Associative Property of Multiplication](https://tasks.illustrativemathematics.org/content-standards/MD/5/C/5/tasks/1655). Each full layer holds length × width unit cubes. Multiplying by height counts all layers including hidden cubes. Internal dimensions are whole units, with no packing gaps or padding. The diagram shows only visible faces. The story artwork is decorative.
+
+## 2026-12-21 — The Saltglass Shrine / 鹽晶神殿
+
+[OpenStax Chemistry 2e §10.6](https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids) describes ionic lattices and the simplest Al₂O₃ ratio. In this model of binary ionic solids, counts times signed charges sum to zero. Multiples also balance but only the smallest positive numbers describe the requested empirical formula. Rows and colours are counters, with no inference about actual crystal structure, colour or formation. Only virtual tiles are used.

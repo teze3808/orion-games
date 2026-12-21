@@ -304,3 +304,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-19 — The Tremor Vault / 震波寶庫 is playable. Rank stations by distance to recover Earthbeat / 地脈.
 
 2026-12-20 — The Jade Skyship / 翡翠飛船 is playable. Pack three boxes to earn Jadeflight / 翠羽.
+
+2026-12-21 — The Saltglass Shrine / 鹽晶神殿 is playable. Balance three locks to earn Sun and Moon / 日月.
