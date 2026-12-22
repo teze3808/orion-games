@@ -146,3 +146,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-20 | The Jade Skyship / 翡翠飛船 | Mathematics · Volume in unit cubes | games/orion-volume/ |
 
 | 2026-12-21 | The Saltglass Shrine / 鹽晶神殿 | Chemistry · Ionic formula ratios | games/orion-salts/ |
+
+| 2026-12-22 | The Firefly Causeways / 螢光群橋 | Engineering · Network redundancy | games/orion-bridges/ |

@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and ninety-two missions are implemented, including The Saltglass Shrine. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and ninety-three missions are implemented, including The Firefly Causeways. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -666,3 +666,7 @@ Mission volume has six saved journeys. Adjust height, then width and height, the
 ## 2026-12-21 — The Saltglass Shrine / 鹽晶神殿
 
 Mission salts has six journeys. Find the smallest positive whole-number ion counts giving zero charge on each of three locks to earn sunmoon (Sun and Moon / 日月). Each tray holds up to six virtual tiles per type. Run node tests/salts.cjs for all 882 settings, invalid selections and reward recovery.
+
+## 2026-12-22 — The Firefly Causeways / 螢光群橋
+
+Mission bridges has six saved map rotations. Use up to one, one and two new crossings on three lagoons respectively. All islands must remain reachable from A after any individual crossing closes, including new ones. Earn linkspan (Linkspan / 連橋) once. Run node tests/bridges.cjs for all 1,152 subsets against a separate cut test, invalid moves and save recovery.

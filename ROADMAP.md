@@ -306,3 +306,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-20 — The Jade Skyship / 翡翠飛船 is playable. Pack three boxes to earn Jadeflight / 翠羽.
 
 2026-12-21 — The Saltglass Shrine / 鹽晶神殿 is playable. Balance three locks to earn Sun and Moon / 日月.
+
+2026-12-22 — The Firefly Causeways / 螢光群橋 is playable. Protect three island networks to earn Linkspan / 連橋.

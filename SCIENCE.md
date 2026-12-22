@@ -460,3 +460,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-21 — The Saltglass Shrine / 鹽晶神殿
 
 [OpenStax Chemistry 2e §10.6](https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids) describes ionic lattices and the simplest Al₂O₃ ratio. In this model of binary ionic solids, counts times signed charges sum to zero. Multiples also balance but only the smallest positive numbers describe the requested empirical formula. Rows and colours are counters, with no inference about actual crystal structure, colour or formation. Only virtual tiles are used.
+
+## 2026-12-22 — The Firefly Causeways / 螢光群橋
+
+[NetworkX, Bridges](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bridges.bridges.html) explains why removing an edge outside any cycle disconnects a connected graph. Each physical crossing is a two-way edge. Only lettered islands are junctions. The model checks one closure at a time, assumes equal token costs and ignores loads, terrain, capacity and structural design. Each partition needs at least two crossing edges so that one remains available after a closure.

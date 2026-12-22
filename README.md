@@ -343,3 +343,5 @@ All regression suites passed, including 6,480 dial pairs compared against genera
 2026-12-20 — [The Jade Skyship / 翡翠飛船](dist/games/orion-volume/) explores volume by packing layers of unit cubes.
 
 2026-12-21 — [The Saltglass Shrine / 鹽晶神殿](dist/games/orion-salts/) explores charge balance and simplest ionic ratios with virtual tiles.
+
+2026-12-22 — [The Firefly Causeways / 螢光群橋](dist/games/orion-bridges/) explores engineering redundancy by testing alternate routes across islands.
