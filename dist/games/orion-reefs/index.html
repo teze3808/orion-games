@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Coral Census</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261223"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="reefs"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Coral Census" data-zh="珊瑚礁大調查"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="The golden key from the fireflies fits a chest below the lagoon. A turtle guards its three pearl seals. Help her check the fish surveys to turn the key." data-zh="螢火蟲照亮的金鑰匙正好能插進潟湖底的寶箱。海龜守護着三道珍珠封印。幫牠核對魚群調查紀錄，轉動鑰匙。"></p></details></div>
+<div class="scene"><img src="reef.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 id="stageTitle"></h2>
+<p data-en="Each column is a different fish species. Tap a row to select it or tap again to remove it." data-zh="每一欄代表一種魚。輕按一行即可選取，再按一次可取消。"></p>
+<div class="row" id="legend" aria-hidden="true"></div>
+<button class="row" id="reef0"></button><button class="row" id="reef1"></button><button class="row" id="reef2"></button><button class="row" id="reef3"></button>
+</section><section><h2 id="goal"></h2>
+<p id="ask"></p><p id="picked" role="status"></p>
+<button id="reset" data-en="Clear choices" data-zh="清除選擇"></button>
+<details><summary data-en="About the survey" data-zh="關於調查"></summary>
+<p data-en="These fictional snapshots each show 12 fish. Zero means none seen. A survey can miss species that live on the reef. Use only the chart." data-zh="每張模擬調查表的每一行都記錄了十二條魚。零表示沒有觀察到。調查可能會漏掉礁上某些魚種。請只用表中的數據。"></p></details>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Check survey" data-zh="核對紀錄"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next survey →" data-zh="下一組紀錄 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🪸 The Coralheart Sigil" data-zh="🪸 珊瑚心符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New surveys" data-zh="新調查"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261223-reefs"></script><script src="../../shared/discovery.js?v=20261223-reefs"></script><script src="game.js?v=20261223"></script></body></html>

@@ -308,3 +308,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-21 — The Saltglass Shrine / 鹽晶神殿 is playable. Balance three locks to earn Sun and Moon / 日月.
 
 2026-12-22 — The Firefly Causeways / 螢光群橋 is playable. Protect three island networks to earn Linkspan / 連橋.
+
+2026-12-23 — The Coral Census / 珊瑚礁大調查 is playable. Compare survey records to earn Coralheart / 珊瑚心.

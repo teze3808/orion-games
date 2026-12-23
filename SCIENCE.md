@@ -464,3 +464,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-22 — The Firefly Causeways / 螢光群橋
 
 [NetworkX, Bridges](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bridges.bridges.html) explains why removing an edge outside any cycle disconnects a connected graph. Each physical crossing is a two-way edge. Only lettered islands are junctions. The model checks one closure at a time, assumes equal token costs and ignores loads, terrain, capacity and structural design. Each partition needs at least two crossing edges so that one remains available after a closure.
+
+## 2026-12-23 — The Coral Census / 珊瑚礁大調查
+
+[Biology LibreTexts, Species Richness and Diversity](https://bio.libretexts.org/Courses/Norco_College/Principles_of_Ecology/05%3A_Community_Ecology/5.05%3A_Species_Richness_and_Diversity) and [Community Ecology, page 4](https://esports.bluefield.edu/textbooks-009/campbell-biology-chapter-community-ecology-us.pdf#page=4). Observed richness counts species recorded at least once. Evenness concerns their relative abundances. We test only perfect evenness, when all positive counts match. Each fictional record has 12 observations and four possible species. Zero means undetected. The exercise makes no inference about total reef diversity or health. All observations are virtual.
