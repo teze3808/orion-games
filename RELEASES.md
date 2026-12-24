@@ -150,3 +150,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-22 | The Firefly Causeways / 螢光群橋 | Engineering · Network redundancy | games/orion-bridges/ |
 
 | 2026-12-23 | The Coral Census / 珊瑚礁大調查 | Ecology · Species richness and evenness | games/orion-reefs/ |
+
+| 2026-12-24 | The Snowbell Tower / 雪鈴鐘樓 | Physics · Frequency, pitch and octaves | games/orion-pitch/ |

@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Snowbell Tower</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261224"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="pitch"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Snowbell Tower" data-zh="雪鈴鐘樓"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="A snowflake inside the coral crown leads the fox to a silent tower. Tune three notes to open the sapphire chest and bring the winter bell back to life." data-zh="珊瑚皇冠裏的一片雪花帶領小狐狸來到寂靜的鐘樓。調好三個音，打開藍寶石寶箱，讓冬日鐘聲再次響起。"></p></details></div>
+<div class="scene"><img src="tower.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 data-en="Tower note" data-zh="鐘樓的音"></h2>
+<p id="reference"></p><svg id="guide" viewBox="0 0 360 54" aria-hidden="true"></svg>
+<h2 data-en="Your note" data-zh="你的音"></h2>
+<p id="reading" role="status"></p><svg id="wave" viewBox="0 0 360 54" aria-hidden="true"></svg>
+<p data-en="Both traces show 20 milliseconds." data-zh="兩幅波形圖各顯示二十毫秒。"></p>
+<button id="listen" data-en="♪ Hear tower, then yours" data-zh="♪ 先聽鐘樓的音，再聽你的音"></button>
+<p id="sound" role="status"></p></section>
+<section><h2 id="goal"></h2><p id="ask"></p>
+<label for="dial" data-en="Your frequency (Hz)" data-zh="你的頻率（赫茲）"></label> <strong id="hz"></strong>
+<input type="range" id="dial" min="150" max="900" step="50">
+<button id="reset" data-en="Reset dial" data-zh="重設刻度"></button>
+<details><summary data-en="About the sound" data-zh="關於聲音"></summary><p data-en="The puzzle uses pure tones. Real bells produce many frequencies together. Sound is optional." data-zh="遊戲使用純音。真正的鐘會同時發出多種頻率的聲音。不開聲音也能遊玩。"></p></details>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Test the lock" data-zh="試開鎖"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next lock →" data-zh="下一道鎖 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🔔 The Frostnote Sigil" data-zh="🔔 雪音符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New notes" data-zh="新音符"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261224-pitch"></script><script src="../../shared/discovery.js?v=20261224-pitch"></script><script src="game.js?v=20261224"></script></body></html>

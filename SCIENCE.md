@@ -468,3 +468,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-23 — The Coral Census / 珊瑚礁大調查
 
 [Biology LibreTexts, Species Richness and Diversity](https://bio.libretexts.org/Courses/Norco_College/Principles_of_Ecology/05%3A_Community_Ecology/5.05%3A_Species_Richness_and_Diversity) and [Community Ecology, page 4](https://esports.bluefield.edu/textbooks-009/campbell-biology-chapter-community-ecology-us.pdf#page=4). Observed richness counts species recorded at least once. Evenness concerns their relative abundances. We test only perfect evenness, when all positive counts match. Each fictional record has 12 observations and four possible species. Zero means undetected. The exercise makes no inference about total reef diversity or health. All observations are virtual.
+
+## 2026-12-24 — The Snowbell Tower / 雪鈴鐘樓
+
+[MIT Laboratory for Computer Science, TM-172, p. 26](https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TM-172.pdf#page=26) explains the two-to-one frequency ratio of an octave. Frequency in hertz counts cycles per second. Each trace shows 0.020 seconds, so 400 Hz gives eight cycles. The puzzle models a single sine tone per note, with gentle fades in playback. It ignores the many simultaneous partials of a physical bell. The artwork supplies no measurements.
