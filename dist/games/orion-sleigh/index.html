@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Starlight Sleigh</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261225"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="sleigh"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Starlight Sleigh" data-zh="星光雪橇"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="The Snowbell Tower rings on Christmas morning. Inside the sapphire chest, the fox finds a sleigh key. Deliver starlight to three courtyards to reveal the hidden star on the city tree." data-zh="聖誕早上，雪鈴鐘樓響起。小狐狸在藍寶石寶箱裏找到雪橇鑰匙。把星光送到三個庭院，讓古城聖誕樹上隱藏的星星亮起來。"></p></details></div>
+<div class="scene"><img src="sleigh.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 id="stageTitle"></h2>
+<p data-en="Pack the most stars you can within the load limit. Tap a parcel to add or remove it." data-zh="在限重之內，盡量多載星星。輕按禮物即可裝上或卸下。"></p>
+<div id="parcels"><button class="row" id="gift0"></button><button class="row" id="gift1"></button><button class="row" id="gift2"></button><button class="row" id="gift3"></button><button class="row" id="gift4"></button><button class="row" id="gift5"></button></div></section>
+<section><h2 id="goal"></h2>
+<p id="picked" role="status"></p><div id="meter" aria-hidden="true"><div id="fill"></div></div>
+<p id="score"></p>
+<button id="reset" data-en="Unload all" data-zh="全部卸下"></button>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Send sleigh" data-zh="雪橇出發"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next delivery →" data-zh="下一站 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🎁 The Starparcel Sigil" data-zh="🎁 星禮符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New parcels" data-zh="新禮物"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261225-sleigh"></script><script src="../../shared/discovery.js?v=20261225-sleigh"></script><script src="game.js?v=20261225"></script></body></html>

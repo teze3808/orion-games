@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and ninety-five missions are implemented, including The Snowbell Tower. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and ninety-six missions are implemented, including The Starlight Sleigh. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -678,3 +678,7 @@ Mission reefs has six saved survey layouts. Select all and only the records with
 ## 2026-12-24 — The Snowbell Tower / 雪鈴鐘樓
 
 Mission pitch has six saved journeys. Match the tower frequency, then tune an octave up and an octave down from new references. All three locks award frostnote (Frostnote / 雪音) once. Optional Web Audio plays two short pure tones on request. Cycle counts and traces support silent play. Run node tests/pitch.cjs for 288 settings, wave counts, invalid input and save recovery.
+
+## 2026-12-25 — The Starlight Sleigh / 星光雪橇
+
+Mission sleigh has six saved journeys. Maximise stars without exceeding each of three load limits. Any optimal subset wins, including ties. Award starparcel (Starparcel / 星禮) once. Run node tests/sleigh.cjs for 672 combinations, invalid input and save recovery.

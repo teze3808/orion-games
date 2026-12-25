@@ -349,3 +349,5 @@ All regression suites passed, including 6,480 dial pairs compared against genera
 2026-12-23 — [The Coral Census / 珊瑚礁大調查](dist/games/orion-reefs/) compares observed species richness and evenness in reef fish surveys.
 
 2026-12-24 — [The Snowbell Tower / 雪鈴鐘樓](dist/games/orion-pitch/) explores pitch and octaves through visual wave matching and optional tones.
+
+2026-12-25 — [The Starlight Sleigh / 星光雪橇](dist/games/orion-sleigh/) explores the 0/1 knapsack problem through Christmas deliveries.

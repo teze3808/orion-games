@@ -472,3 +472,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-24 — The Snowbell Tower / 雪鈴鐘樓
 
 [MIT Laboratory for Computer Science, TM-172, p. 26](https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TM-172.pdf#page=26) explains the two-to-one frequency ratio of an octave. Frequency in hertz counts cycles per second. Each trace shows 0.020 seconds, so 400 Hz gives eight cycles. The puzzle models a single sine tone per note, with gentle fades in playback. It ignores the many simultaneous partials of a physical bell. The artwork supplies no measurements.
+
+## 2026-12-25 — The Starlight Sleigh / 星光雪橇
+
+[Google OR-Tools, The Knapsack Problem](https://developers.google.com/optimization/pack/knapsack). Each parcel is indivisible and available once. The single constraint is total mass, with independent loads and additive fictional star values. The game compares feasible subsets recursively and accepts all optimal scores. The test independently enumerates bit masks. Physical size and sleigh dynamics are outside this model.

@@ -312,3 +312,5 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-23 — The Coral Census / 珊瑚礁大調查 is playable. Compare survey records to earn Coralheart / 珊瑚心.
 
 2026-12-24 — The Snowbell Tower / 雪鈴鐘樓 is playable. Tune three notes to earn Frostnote / 雪音.
+
+2026-12-25 — The Starlight Sleigh / 星光雪橇 is playable. Pack three deliveries to earn Starparcel / 星禮.
