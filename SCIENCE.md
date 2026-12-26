@@ -476,3 +476,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-25 — The Starlight Sleigh / 星光雪橇
 
 [Google OR-Tools, The Knapsack Problem](https://developers.google.com/optimization/pack/knapsack). Each parcel is indivisible and available once. The single constraint is total mass, with independent loads and additive fictional star values. The game compares feasible subsets recursively and accepts all optimal scores. The test independently enumerates bit masks. Physical size and sleigh dynamics are outside this model.
+
+## 2026-12-26 — The Light-Year Letters / 光年密函
+
+[NASA Science, What is a light-year?](https://science.nasa.gov/exoplanets/what-is-a-light-year/) explains the distance light travels in a year and why we see distant objects in the past. For stationary endpoints in a common frame, a vacuum path of d light-years takes d years. Instant reflection doubles the path. Each year tick represents the same calendar instant in a simplified uniform year. The envelope represents a pulse. Route lengths are normalised to the display, and dates refer to fictional signals.
