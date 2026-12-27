@@ -316,3 +316,7 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 2026-12-25 — The Starlight Sleigh / 星光雪橇 is playable. Pack three deliveries to earn Starparcel / 星禮.
 
 2026-12-26 — The Light-Year Letters / 光年密函 is playable. Date three light signals to earn Timebeam / 時光束.
+
+## 2026-12-27 — The Lotus Fleet / 蓮燈船隊
+
+Implemented percentage of a quantity through halves, quarters and multiples of five percent.

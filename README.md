@@ -353,3 +353,7 @@ All regression suites passed, including 6,480 dial pairs compared against genera
 2026-12-25 — [The Starlight Sleigh / 星光雪橇](dist/games/orion-sleigh/) explores the 0/1 knapsack problem through Christmas deliveries.
 
 2026-12-26 — [The Light-Year Letters / 光年密函](dist/games/orion-lightyears/) explores light travel time and the distance unit light-year.
+
+## 2026-12-27 — The Lotus Fleet / 蓮燈船隊
+
+Play [The Lotus Fleet](dist/games/orion-percent/) to find a percentage of a set of lotus lamps.

@@ -480,3 +480,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-26 — The Light-Year Letters / 光年密函
 
 [NASA Science, What is a light-year?](https://science.nasa.gov/exoplanets/what-is-a-light-year/) explains the distance light travels in a year and why we see distant objects in the past. For stationary endpoints in a common frame, a vacuum path of d light-years takes d years. Instant reflection doubles the path. Each year tick represents the same calendar instant in a simplified uniform year. The envelope represents a pulse. Route lengths are normalised to the display, and dates refer to fictional signals.
+
+## 2026-12-27 — The Lotus Fleet / 蓮燈船隊
+
+[Common Core 6.RP.A.3.c](https://www.thecorestandards.org/Math/Content/6/RP/) defines percent as a rate per hundred. For N lamps and p percent, the exact count is N × p ÷ 100. All combinations give whole lamps. Only the grid counts. The painted lights and magical bridges are story elements.
