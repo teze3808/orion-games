@@ -158,3 +158,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-26 | The Light-Year Letters / 光年密函 | Astronomy · Light-years and signal travel time | games/orion-lightyears/ |
 
 | 2026-12-27 | The Lotus Fleet / 蓮燈船隊 | Mathematics · Percentages | games/orion-percent/ |
+
+| 2026-12-28 | The Frost Rail / 冰霜鐵道 | Physics · Conservation of momentum | games/orion-momentum/ |

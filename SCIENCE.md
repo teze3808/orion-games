@@ -484,3 +484,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-27 — The Lotus Fleet / 蓮燈船隊
 
 [Common Core 6.RP.A.3.c](https://www.thecorestandards.org/Math/Content/6/RP/) defines percent as a rate per hundred. For N lamps and p percent, the exact count is N × p ÷ 100. All combinations give whole lamps. Only the grid counts. The painted lights and magical bridges are story elements.
+
+## 2026-12-28 — The Frost Rail / 冰霜鐵道
+
+[The Physics Classroom, Solving Problems Using Momentum Conservation](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Momentum-and-Collisions/Solving-Collision-Problems/Lecture-Notes/LessonNotes.pdf?lang=en-US) supports the isolated system model. Right is positive. The joined velocity is (m₁v₁ − m₂v₂)/(m₁ + m₂) for opposing speed magnitudes. On the level track we neglect external horizontal impulse. Carts stick, so kinetic energy need not be conserved. Arrows share a scale rescaled per trial. The treasure locks are fiction.

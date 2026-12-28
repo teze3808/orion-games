@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Frost Rail</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261228"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="momentum"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Frost Rail" data-zh="冰霜鐵道"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="A silver ticket from the lotus boats leads the clockwork fox to the ice palace. The treasure has three clasps. Each opens only when two carts click together and come to a stop." data-zh="蓮燈船上的銀車票帶領發條狐狸來到冰宮。寶箱有三個鎖扣，每次兩節車卡扣在一起並剛好停下，就能打開一個。"></p></details></div>
+<div class="scene"><img src="rail.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 id="stageTitle"></h2>
+<p id="fox"></p><p id="reference"></p>
+<h3 data-en="Momentum before coupling" data-zh="連接前的動量"></h3>
+<div class="track" aria-hidden="true"><i id="right"></i><i id="left"></i></div>
+<p id="reading" role="status"></p></section>
+<section><h2 id="goal" data-en="Make the joined carts stop" data-zh="讓車卡連接後剛好停下"></h2>
+<label for="dial" data-en="Fox cart speed →" data-zh="狐狸車速 →"></label> <strong id="count"></strong>
+<input type="range" id="dial" min="0" max="16" step="1">
+<button id="less">−</button> <button id="more">+</button>
+<button id="reset" data-en="Reset speed" data-zh="重設車速"></button>
+<details><summary data-en="About the model" data-zh="關於模型"></summary><p data-en="The carts move on a level track and stick together. We ignore friction and air resistance. Mass includes cargo. Bar lengths show momentum size on the same scale within each trial." data-zh="兩節車卡在水平路軌上移動，碰撞後扣在一起。模型忽略摩擦力和空氣阻力，質量包括所載物品。每次試驗中，兩條棒用相同比例顯示動量大小。"></p></details>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Couple carts" data-zh="連接車卡"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next track →" data-zh="下一條路軌 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🚃 The Frostlink Sigil" data-zh="🚃 霜扣符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New journey" data-zh="新旅程"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261228-momentum"></script><script src="../../shared/discovery.js?v=20261228-momentum"></script><script src="game.js?v=20261228"></script></body></html>

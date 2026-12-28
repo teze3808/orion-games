@@ -320,3 +320,7 @@ Mission `boyle`, sigil `breathspace` / 氣域. Three fixed-temperature gas press
 ## 2026-12-27 — The Lotus Fleet / 蓮燈船隊
 
 Implemented percentage of a quantity through halves, quarters and multiples of five percent.
+
+## 2026-12-28 — The Frost Rail / 冰霜鐵道
+
+Implemented conservation of momentum through perfectly inelastic collisions with equal and unequal masses.

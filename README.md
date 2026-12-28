@@ -357,3 +357,7 @@ All regression suites passed, including 6,480 dial pairs compared against genera
 ## 2026-12-27 — The Lotus Fleet / 蓮燈船隊
 
 Play [The Lotus Fleet](dist/games/orion-percent/) to find a percentage of a set of lotus lamps.
+
+## 2026-12-28 — The Frost Rail / 冰霜鐵道
+
+Play [The Frost Rail](dist/games/orion-momentum/) to balance opposing momenta.
