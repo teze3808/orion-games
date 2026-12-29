@@ -361,3 +361,7 @@ Play [The Lotus Fleet](dist/games/orion-percent/) to find a percentage of a set 
 ## 2026-12-28 — The Frost Rail / 冰霜鐵道
 
 Play [The Frost Rail](dist/games/orion-momentum/) to balance opposing momenta.
+
+## 2026-12-29 — The Hundred Doors / 百門寶殿
+
+Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs and perfect squares.

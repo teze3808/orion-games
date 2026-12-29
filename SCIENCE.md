@@ -488,3 +488,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-28 — The Frost Rail / 冰霜鐵道
 
 [The Physics Classroom, Solving Problems Using Momentum Conservation](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Momentum-and-Collisions/Solving-Collision-Problems/Lecture-Notes/LessonNotes.pdf?lang=en-US) supports the isolated system model. Right is positive. The joined velocity is (m₁v₁ − m₂v₂)/(m₁ + m₂) for opposing speed magnitudes. On the level track we neglect external horizontal impulse. Carts stick, so kinetic energy need not be conserved. Arrows share a scale rescaled per trial. The treasure locks are fiction.
+
+## 2026-12-29 — The Hundred Doors / 百門寶殿
+
+[Saginaw Valley State University, Math Olympics solution 1](https://www.svsu.edu/media/matholympics/docs/matholympicspdf/solution1_2007.pdf) explains how positive factors pair except at the square root of a perfect square. All 100 doors start closed. Each gallery shows six doors after up to 2, 5 or 100 passes. Only the final pass count of 100 guarantees that every divisor has acted on every door.

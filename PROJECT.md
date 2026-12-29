@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and ninety-nine missions are implemented, including The Frost Rail. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and one hundred missions are implemented, including The Hundred Doors. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -694,3 +694,7 @@ Six saved voyages use percent. Match three exact shares to earn lotuswake (Lotus
 ## 2026-12-28 — The Frost Rail / 冰霜鐵道
 
 Six saved journeys use momentum. Stop the joined carts on three tracks to earn frostlink (Frostlink / 霜扣) once. Run node tests/momentum.cjs to check 306 speeds, momentum arrows, invalid inputs and save recovery.
+
+## 2026-12-29 — The Hundred Doors / 百門寶殿
+
+Six journeys use doors. Match all open doors in three galleries to earn hundredfold (Hundredfold / 百門) once. Run node tests/doors.cjs for 10,100 states, 1,152 key sets and save recovery.

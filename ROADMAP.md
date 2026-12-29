@@ -324,3 +324,7 @@ Implemented percentage of a quantity through halves, quarters and multiples of f
 ## 2026-12-28 — The Frost Rail / 冰霜鐵道
 
 Implemented conservation of momentum through perfectly inelastic collisions with equal and unequal masses.
+
+## 2026-12-29 — The Hundred Doors / 百門寶殿
+
+Implemented factor parity and square numbers through the hundred doors puzzle.

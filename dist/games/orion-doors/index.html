@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Hundred Doors</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261229"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="doors"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Hundred Doors" data-zh="百門寶殿"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="The silver rail key fits a palace of 100 doors! For Orion’s hundredth mission, the fox needs three sets of keys. Only open doors lead to the celebration treasure." data-zh="百門寶殿的銀匙打開了百門寶殿！在 Orion 的第一百個任務中，發條狐狸要集齊三組鑰匙。只有打開的門才通往慶典寶藏。"></p></details></div>
+<div class="scene"><img src="hall.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 data-en="Watch six of the 100 doors" data-zh="觀察一百扇門中的六扇"></h2>
+<p data-en="All start closed. On pass 1 flip every door, on pass 2 every second door, then every third, and so on. Each flip opens or closes a door." data-zh="所有門最初都關着。第一輪把每扇門開關一次，第二輪每兩扇切換一次，第三輪每三扇切換一次，如此類推。關着的門會打開，開着的門會關上。"></p>
+<div id="doors" role="status"></div>
+<label for="dial" data-en="Replay passes" data-zh="重播各輪"></label> <strong id="count"></strong>
+<input type="range" id="dial" min="0" step="1">
+<button id="less" aria-label="−1">−1</button> <button id="more" aria-label="+1">+1</button>
+<button id="end" data-en="Last pass" data-zh="最後一輪"></button></section>
+<section><h2 id="goal"></h2><p data-en="Choose one key for each door that will be open at the end of this gallery’s last pass." data-zh="選出這座迴廊最後一輪結束時所有開門的對應鑰匙。"></p>
+<div id="keys"><button id="key0"></button><button id="key1"></button><button id="key2"></button><button id="key3"></button><button id="key4"></button><button id="key5"></button></div>
+<button id="reset" data-en="Clear keys" data-zh="清除選擇"></button>
+<div id="finale" hidden></div>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Check keys" data-zh="核對鑰匙"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next gallery →" data-zh="下一座迴廊 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🚪 The Hundredfold Sigil" data-zh="🚪 百門符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New journey" data-zh="新旅程"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261229-doors"></script><script src="../../shared/discovery.js?v=20261229-doors"></script><script src="game.js?v=20261229"></script></body></html>

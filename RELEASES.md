@@ -160,3 +160,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-27 | The Lotus Fleet / 蓮燈船隊 | Mathematics · Percentages | games/orion-percent/ |
 
 | 2026-12-28 | The Frost Rail / 冰霜鐵道 | Physics · Conservation of momentum | games/orion-momentum/ |
+
+| 2026-12-29 | The Hundred Doors / 百門寶殿 | Mathematics · Factor pairs and perfect squares | games/orion-doors/ |
