@@ -57,6 +57,8 @@ function render(){
     key.disabled=solved;
   });
   byId('count').textContent=pass+' / '+limit();
+  byId('less').setAttribute('aria-label',t('Previous pass','上一輪'));
+  byId('more').setAttribute('aria-label',t('Next pass','下一輪'));
   byId('dial').max=limit();
   byId('dial').value=pass;
   byId('dial').disabled=byId('reset').disabled=solved;
