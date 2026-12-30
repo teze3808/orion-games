@@ -365,3 +365,7 @@ Play [The Frost Rail](dist/games/orion-momentum/) to balance opposing momenta.
 ## 2026-12-29 — The Hundred Doors / 百門寶殿
 
 Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs and perfect squares.
+
+## 2026-12-30 — The Dew Garden / 晨露花園
+
+[The Dew Garden](dist/games/orion-dew/) explores dew point by testing virtual leaves.

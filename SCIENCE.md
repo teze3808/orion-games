@@ -492,3 +492,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-29 — The Hundred Doors / 百門寶殿
 
 [Saginaw Valley State University, Math Olympics solution 1](https://www.svsu.edu/media/matholympics/docs/matholympicspdf/solution1_2007.pdf) explains how positive factors pair except at the square root of a perfect square. All 100 doors start closed. Each gallery shows six doors after up to 2, 5 or 100 passes. Only the final pass count of 100 guarantees that every divisor has acted on every door.
+
+## 2026-12-30 — The Dew Garden / 晨露花園
+
+[US National Weather Service, Dew and Frost Development](https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm) describes saturation and cooling of surfaces. The model holds ambient air at 25 °C and fixes water vapour pressure within each garden. It marks saturation onset as dew at equality and condensation below it. Each trial starts with a dry leaf. Whole-degree thresholds and instantaneous readings omit drop growth, evaporation history and wind. All temperatures are above freezing. The giant pearl and key are fictional.

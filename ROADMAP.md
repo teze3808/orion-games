@@ -328,3 +328,7 @@ Implemented conservation of momentum through perfectly inelastic collisions with
 ## 2026-12-29 — The Hundred Doors / 百門寶殿
 
 Implemented factor parity and square numbers through the hundred doors puzzle.
+
+## 2026-12-30 — The Dew Garden / 晨露花園
+
+Implemented condensation on cool surfaces and experimental identification of the dew point.
