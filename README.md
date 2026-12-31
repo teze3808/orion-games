@@ -369,3 +369,7 @@ Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs
 ## 2026-12-30 — The Dew Garden / 晨露花園
 
 [The Dew Garden](dist/games/orion-dew/) explores dew point by testing virtual leaves.
+
+## 2026-12-31 — The Midnight Relay / 午夜接力
+
+[The Midnight Relay](dist/games/orion-midnight/) explores UTC offsets and calendar rollover.

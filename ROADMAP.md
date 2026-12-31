@@ -332,3 +332,7 @@ Implemented factor parity and square numbers through the hundred doors puzzle.
 ## 2026-12-30 — The Dew Garden / 晨露花園
 
 Implemented condensation on cool surfaces and experimental identification of the dew point.
+
+## 2026-12-31 — The Midnight Relay / 午夜接力
+
+Implemented local time conversion through three New Year bell puzzles.

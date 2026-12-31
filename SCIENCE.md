@@ -496,3 +496,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-30 — The Dew Garden / 晨露花園
 
 [US National Weather Service, Dew and Frost Development](https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm) describes saturation and cooling of surfaces. The model holds ambient air at 25 °C and fixes water vapour pressure within each garden. It marks saturation onset as dew at equality and condensation below it. Each trial starts with a dry leaf. Whole-degree thresholds and instantaneous readings omit drop growth, evaporation history and wind. All temperatures are above freezing. The giant pearl and key are fictional.
+
+## 2026-12-31 — The Midnight Relay / 午夜接力
+
+[RFC 3339 section 4.2](https://www.rfc-editor.org/rfc/rfc3339#section-4.2) defines the signed offset as local time minus UTC. Add it to the UTC instant to get the local clock and date. Fictional cities have fixed offsets and no daylight changes. The dial uses half-hour steps from noon UTC on 31 December 2026 to noon UTC on 1 January 2027. Bells and the pearl are story elements.

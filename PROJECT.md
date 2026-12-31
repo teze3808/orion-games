@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and 101 missions are implemented, including The Dew Garden. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and 102 missions are implemented, including The Midnight Relay. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -702,3 +702,7 @@ Six journeys use doors. Match all open doors in three galleries to earn hundredf
 ## 2026-12-30 — The Dew Garden / 晨露花園
 
 Six journeys use dew. Find the warmest wet leaf, the coolest dry leaf and an unknown dew point with adjacent dry evidence to earn mistpearl (Mist Pearl / 霧珠) once. Run node tests/dew.cjs for 378 settings and save recovery.
+
+## 2026-12-31 — The Midnight Relay / 午夜接力
+
+Six journeys use midnight. Ring three bells at local New Year midnight, including one half-hour offset and one hidden clock, to earn yearspark (Yearspark / 歲光) once. Run node tests/midnight.cjs for 882 time settings and save recovery.

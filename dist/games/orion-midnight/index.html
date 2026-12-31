@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Midnight Relay</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20261231"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="midnight"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Midnight Relay" data-zh="午夜接力"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="The Mist Pearl wakes a globe on the fox’s balcony. Ring each city’s bell as its new year begins. Three chimes will reveal the treasure hidden inside the globe." data-zh="霧珠喚醒了狐狸露台上的地球儀。在每座城迎接新年的一刻敲鐘。三下鐘聲會揭開地球儀內的寶藏。"></p></details></div>
+<div class="scene"><img src="globe.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 data-en="One moment, three cities" data-zh="同一刻，三座城"></h2>
+<div id="board" role="status"></div>
+<p id="reading"></p></section>
+<section><h2 id="goal"></h2>
+<p data-en="Set the world clock so the bell rings at 00:00 on 1 January in the marked city." data-zh="調校世界時鐘，讓標示的城市在 1 月 1 日零時正響鐘。"></p>
+<label for="dial" data-en="World clock · UTC" data-zh="世界時鐘 · UTC"></label> <strong id="count"></strong>
+<input type="range" id="dial" min="0" max="48" step="1">
+<button id="less">−30 min</button> <button id="more">+30 min</button>
+<button id="reset" data-en="Rewind" data-zh="回到起點"></button>
+<details><summary data-en="About the clocks" data-zh="關於時鐘"></summary><p data-en="These imaginary cities keep fixed offsets from Coordinated Universal Time (UTC). The dial moves in half hours. Real time zones can change with seasons or use other offsets." data-zh="這些虛構城市與協調世界時（UTC）的時差固定。滑桿每格為半小時。真實時區的時差可能隨季節改變，也可以有其他時差。"></p></details>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Ring bell" data-zh="敲鐘"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next city →" data-zh="下一座城 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🎆 The Yearspark Sigil" data-zh="🎆 歲光符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New journey" data-zh="新旅程"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20261231-midnight"></script><script src="../../shared/discovery.js?v=20261231-midnight"></script><script src="game.js?v=20261231"></script></body></html>
