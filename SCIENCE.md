@@ -500,3 +500,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2026-12-31 — The Midnight Relay / 午夜接力
 
 [RFC 3339 section 4.2](https://www.rfc-editor.org/rfc/rfc3339#section-4.2) defines the signed offset as local time minus UTC. Add it to the UTC instant to get the local clock and date. Fictional cities have fixed offsets and no daylight changes. The dial uses half-hour steps from noon UTC on 31 December 2026 to noon UTC on 1 January 2027. Bells and the pearl are story elements.
+
+## 2027-01-01 — The Sunrise Airship / 晨曦飛船
+
+[NIST Dictionary of Algorithms and Data Structures, finite state machine](https://xlinux.nist.gov/dads/HTML/finiteStateMachine.html) defines the state and input transition model. Each flight uses six island states and two inputs. A row and column identify exactly one next island, including self-loops. The move budget and undo history are game controls outside the compass model. The fictional routes do not simulate aerodynamics.

@@ -373,3 +373,7 @@ Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs
 ## 2026-12-31 — The Midnight Relay / 午夜接力
 
 [The Midnight Relay](dist/games/orion-midnight/) explores UTC offsets and calendar rollover.
+
+## 2027-01-01 — The Sunrise Airship / 晨曦飛船
+
+[The Sunrise Airship](dist/games/orion-airship/) explores finite state machines with a two-button compass.

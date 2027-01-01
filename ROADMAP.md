@@ -336,3 +336,7 @@ Implemented condensation on cool surfaces and experimental identification of the
 ## 2026-12-31 — The Midnight Relay / 午夜接力
 
 Implemented local time conversion through three New Year bell puzzles.
+
+## 2027-01-01 — The Sunrise Airship / 晨曦飛船
+
+Implemented deterministic transitions through island flight tables and limited moves.

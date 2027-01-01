@@ -166,3 +166,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-30 | The Dew Garden / 晨露花園 | Earth science · Dew point and condensation | games/orion-dew/ |
 
 | 2026-12-31 | The Midnight Relay / 午夜接力 | Mathematics · UTC offsets and date rollover | games/orion-midnight/ |
+
+| 2027-01-01 | The Sunrise Airship / 晨曦飛船 | Computing · Finite state machines | games/orion-airship/ |
