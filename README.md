@@ -377,3 +377,7 @@ Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs
 ## 2027-01-01 — The Sunrise Airship / 晨曦飛船
 
 [The Sunrise Airship](dist/games/orion-airship/) explores finite state machines with a two-button compass.
+
+## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
+
+[The Cloud Palace Laboratory](dist/games/orion-phases/) explores melting and boiling points through virtual tests.

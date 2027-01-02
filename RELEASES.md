@@ -168,3 +168,5 @@ Dates use Asia/Hong_Kong. Check this log before adding a daily mission; resume o
 | 2026-12-31 | The Midnight Relay / 午夜接力 | Mathematics · UTC offsets and date rollover | games/orion-midnight/ |
 
 | 2027-01-01 | The Sunrise Airship / 晨曦飛船 | Computing · Finite state machines | games/orion-airship/ |
+
+| 2027-01-02 | The Cloud Palace Laboratory / 雲宮實驗室 | Chemistry · Melting and boiling points | games/orion-phases/ |

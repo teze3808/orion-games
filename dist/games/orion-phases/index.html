@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Cloud Palace Laboratory</title><link rel="icon" href="../../shared/favicon.svg?v=20261011-key"><link rel="stylesheet" href="style.css?v=20270102"><link rel="stylesheet" href="../../shared/discovery.css?v=20261020"></head><body data-mission="phases"><main>
+<header><a href="../../" data-en="← Mission map" data-zh="← 任務地圖"></a><label>Language / 語言 <select id="language"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></label></header>
+<div class="title"><h1 data-en="The Cloud Palace Laboratory" data-zh="雲宮實驗室"></h1>
+<details><summary data-en="Read the story" data-zh="閱讀故事"></summary>
+<p data-en="The sky chart leads the fox to a laboratory above the clouds. Three sample labels blew away when the phases landed! Restore them to open the palace chest." data-zh="天圖帶領狐狸來到雲上的實驗室。飛船降落時吹走了三張樣本標籤！找回正確的標籤，打開雲宮寶箱。"></p></details></div>
+<div class="scene"><img src="palace.jpg" alt="" width="1440" height="720"><span id="progress"></span></div>
+<div class="bench"><section><h2 data-en="Reference cards" data-zh="物質資料卡"></h2>
+<table><thead><tr><th data-en="Label" data-zh="標籤"></th><th data-en="Melting point" data-zh="熔點"></th><th data-en="Boiling point" data-zh="沸點"></th></tr></thead><tbody id="cards"></tbody></table>
+<h3 data-en="Virtual tests" data-zh="虛擬試驗"></h3>
+<p data-en="Test the mystery sample at different temperatures. Compare the results with the cards." data-zh="在不同溫度下測試神秘樣本，把結果與資料卡比較。"></p>
+<div class="tests"><button id="test0"></button><button id="test1"></button><button id="test2"></button></div>
+<p id="reading" role="status"></p></section>
+<section><h2 id="goal"></h2>
+<p data-en="Choose a label once your tests rule out both other cards." data-zh="用試驗結果排除另外兩張資料卡，再選出正確的標籤。"></p>
+<div class="tests"><button id="pick0">A</button><button id="pick1">B</button><button id="pick2">C</button></div>
+<button id="reset" data-en="Clear tests" data-zh="清除試驗紀錄"></button>
+<details><summary data-en="About the model" data-zh="關於模型"></summary><p data-en="Each virtual test uses a fresh portion of a fictional pure substance at the same pressure. We wait for equilibrium and skip exact melting and boiling points, where two phases can coexist. The coloured vessels are story artwork." data-zh="每次虛擬試驗都取用一份新的虛構純物質，在相同壓力下等到狀態平衡。熔點和沸點可有兩種狀態共存，所以試驗避開這些溫度。彩色容器是故事插畫。"></p></details>
+<p id="feedback" role="status"></p><div class="buttons"><button id="check" class="primary" data-en="Identify" data-zh="確認樣本"></button><button id="hint" aria-expanded="false" aria-controls="clues">✧</button><button id="next" hidden data-en="Next sample →" data-zh="下一個樣本 →"></button></div><div id="clues" hidden><ol id="hints"></ol><button id="close" data-en="Close clues" data-zh="收起提示"></button></div><div id="reward" hidden><h3 data-en="🌡️ The Phase Gem Sigil" data-zh="🌡️ 三態晶符印"></h3><p id="saved" role="status"></p><button id="retrySave" data-en="Save sigil again" data-zh="再次儲存符印"></button><a href="../../" data-en="Return to my sigils" data-zh="返回我的符印"></a> <button id="replay" data-en="New journey" data-zh="新旅程"></button></div></section></div></main>
+<script src="../../shared/i18n.js?v=20261110"></script><script src="../../shared/progress.js?v=20270102-phases"></script><script src="../../shared/discovery.js?v=20270102-phases"></script><script src="game.js?v=20270102"></script></body></html>

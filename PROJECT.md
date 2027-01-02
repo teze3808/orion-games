@@ -81,7 +81,7 @@ Run: `python3 -m http.server 8765 --directory dist`.
 Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
 
 ## Scope and next work
-The hub and 103 missions are implemented, including The Sunrise Airship. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
+The hub and 104 missions are implemented, including The Cloud Palace Laboratory. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
 
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
@@ -710,3 +710,7 @@ Six journeys use midnight. Ring three bells at local New Year midnight, includin
 ## 2027-01-01 — The Sunrise Airship / 晨曦飛船
 
 Six journeys use airship. Dock at the target island in two, three and four moves to earn skytrail (Skytrail / 雲跡) once. Run node tests/airship.cjs for 168 routes, displayed transitions, undo and save recovery.
+
+## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
+
+Six journeys use phases. Identify three samples using enough observations to rule out both alternatives to earn phasegem (Phase Gem / 三態晶) once. Run node tests/phases.cjs for 432 combinations, invalid choices and save recovery.

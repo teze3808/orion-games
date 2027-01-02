@@ -504,3 +504,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2027-01-01 — The Sunrise Airship / 晨曦飛船
 
 [NIST Dictionary of Algorithms and Data Structures, finite state machine](https://xlinux.nist.gov/dads/HTML/finiteStateMachine.html) defines the state and input transition model. Each flight uses six island states and two inputs. A row and column identify exactly one next island, including self-loops. The move budget and undo history are game controls outside the compass model. The fictional routes do not simulate aerodynamics.
+
+## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
+
+[Chemguide, Phase diagrams](https://www.chemguide.co.uk/physical/phaseeqia/phasediags.html) explains equilibrium phases at a given temperature and pressure. The fictional pure substances follow one solid–liquid–gas sequence at the same fixed pressure, with no decomposition or supercooling. Trials use fresh portions at equilibrium and avoid boundary temperatures where phases can coexist. Only the listed candidates are possible. Vessel colours and magical vapour are decorative. No real experiments are required.

@@ -340,3 +340,7 @@ Implemented local time conversion through three New Year bell puzzles.
 ## 2027-01-01 — The Sunrise Airship / 晨曦飛船
 
 Implemented deterministic transitions through island flight tables and limited moves.
+
+## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
+
+Implemented identification of pure substances by phase observations at fixed pressure.
