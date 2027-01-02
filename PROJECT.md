@@ -714,3 +714,11 @@ Six journeys use airship. Dock at the target island in two, three and four moves
 ## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
 
 Six journeys use phases. Identify three samples using enough observations to rule out both alternatives to earn phasegem (Phase Gem / 三態晶) once. Run node tests/phases.cjs for 432 combinations, invalid choices and save recovery.
+
+## Play-first mission map and light passage
+
+The first playable registry entry supplies Today's adventure. Set its cover to a filename relative to the mission folder. Search matches either language. Surprise me picks an uncollected mission when available. The collection and confirmed reset live under My sigils.
+
+After success, the shared discovery dialog opens a brass chest and offers a randomized light-path puzzle. Rotate tiles clockwise to connect the two stars. The bonus has no storage, timer or sigil requirement. Keep passage.js before discovery.js and test the bonus on new pages. Run node tests/passage.cjs to verify connected solutions and asset integration.
+
+The laboratory dial selects the same three equilibrium tests as the buttons. The airship tracks the existing transition table. The forge lets players regroup balanced atoms without changing the coefficient test.

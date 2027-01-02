@@ -36,3 +36,12 @@ thead,#goal{color:#ffda8d}
 .buttons{margin-top:12px}
 @media(min-width:700px) and (max-height:820px){.scene{height:clamp(250px,35vw,430px)}}
 @media(max-width:699px){td,th{padding:2px}}
+.sky{position:relative;background:linear-gradient(#1b345eaa,#091f31ee),url(dawn.jpg) center 65%/cover;border-radius:14px;padding:46px 0 8px}
+#craft{position:absolute;top:2px;font-size:30px;transform:translateX(-50%);filter:drop-shadow(0 3px 4px #000)}
+#islands{display:grid;grid-template-columns:repeat(6,1fr);justify-items:center}
+#islands b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#142a40;border:1px solid #a6c5db}
+#islands .port{outline:2px dashed gold;outline-offset:2px}
+#islands .aboard{color:#251e10;background:#ffdc8b}
+@media(prefers-reduced-motion:no-preference){#craft{transition:left .55s ease-in-out}}
+@media(max-width:699px){.bench>section:nth-child(2){order:-1}.title{display:block}.title h1{font-size:24px}}
+@media(min-width:700px){.scene{height:clamp(144px,21vh,280px)}}

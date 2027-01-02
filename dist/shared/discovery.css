@@ -9,3 +9,30 @@
 @media(prefers-reduced-motion:no-preference){.discovery-frame{animation:discovery-enter .45s ease-out}}
 
 body:has(#discoveryDialog[open]){overflow:hidden}
+
+/* A hinged brass coffer reveals a star when a mission is solved. */
+.discovery-dialog .relic{position:relative;float:right;margin:38px 12px 10px 16px;width:68px;height:38px;border:3px solid #f8c570;border-radius:4px 4px 10px 10px;background:linear-gradient(90deg,#773826 10%,#e5ae55 10% 17%,#884929 17% 83%,#e5ae55 83% 90%,#773826 90%);box-shadow:0 -12px 30px #ffbe5659}
+.relic:after{content:"◆";position:absolute;inset:3px 0;text-align:center;font:700 20px Georgia;color:#ffe69c}
+.relic i{position:absolute;bottom:100%;left:-3px;width:68px;height:20px;background:linear-gradient(#ad582d,#572516);border:3px solid #e3ab54;border-radius:15px 15px 0 0;transform-origin:left bottom;transform:rotate(-24deg)}
+.discovery-dialog .relic b{position:absolute;bottom:80%;left:27%;font:36px/1 Georgia;color:#fff6ae;text-shadow:0 0 14px #ffae30;z-index:1}
+@media(prefers-reduced-motion:no-preference){
+ .discovery-dialog[open] .relic i{animation:liftLid .7s ease-out}
+ .discovery-dialog[open] .relic b{animation:findStar 1s ease-out}
+ #passage.unsealed .beam{animation:gateLight .85s ease-out}
+}
+@keyframes liftLid{from{transform:rotate(0)}}
+@keyframes findStar{0%,35%{opacity:0;transform:translateY(22px) scale(.25)}78%{transform:translateY(-8px) scale(1.35)}}
+@keyframes gateLight{50%{filter:drop-shadow(0 0 12px #ffe98e)}}
+.discovery-dialog #passage{position:static;clear:both;margin:10px 0;background:#0b222d;border:1px solid #a18a58;border-radius:12px;padding:0 12px;color:#fff2cc;text-align:center}
+#passage summary{display:list-item;position:static;cursor:pointer;padding:12px 0;color:#ffe19c;font:bold 16px/1.4 system-ui}
+#passage #bonusHelp{position:static;background:none;width:auto;margin:0 0 10px;padding:0;border:0;color:#e1ebe7;font:15px/1.4 system-ui}
+#passage .beam{display:flex;align-items:center;justify-content:center;gap:4px;color:gold}
+#passage .beam>span:last-child{color:#96a4ad}
+#passage.unsealed .beam>span:last-child{color:gold;text-shadow:0 0 8px yellow}
+#passage .light-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:min(204px,100%)}
+#passage .light-grid button{width:100%;min-width:0;height:auto;min-height:44px;aspect-ratio:1;padding:0;margin:0;border-radius:8px;border:1px solid #688295;background:#1d414f;color:#a1c4c8}
+#passage .light-grid button.powered{color:#ffe398;border-color:#e3bc68;background:#5b4026}
+#passage svg{display:block;width:100%;fill:currentColor;stroke:currentColor;stroke-width:6;stroke-linecap:round}
+#passage button:focus-visible,#passage summary:focus-visible{outline:3px solid white;outline-offset:1px}
+#passage output{display:block;margin:8px 0;font-size:15px}
+#passage>button{margin-bottom:12px}

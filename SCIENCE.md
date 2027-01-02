@@ -508,3 +508,7 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
 
 [Chemguide, Phase diagrams](https://www.chemguide.co.uk/physical/phaseeqia/phasediags.html) explains equilibrium phases at a given temperature and pressure. The fictional pure substances follow one solid–liquid–gas sequence at the same fixed pressure, with no decomposition or supercooling. Trials use fresh portions at equilibrium and avoid boundary temperatures where phases can coexist. Only the listed candidates are possible. Vessel colours and magical vapour are decorative. No real experiments are required.
+
+### Visual models for Cloud Palace and the Atomkeeper’s Forge
+
+The dial chooses three separate equilibrium observations at the same pressure. The six moving dots distinguish ordered, pooled and dispersed states qualitatively. Spacing, speed and density are illustrative. The forge pairs atoms of the same element across a balanced equation. The motion illustrates conservation and regrouping only. Paths and timing do not represent a reaction mechanism. Both use the sources and constraints in the original mission notes above.

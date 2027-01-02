@@ -402,7 +402,12 @@
   dialog.id = 'discoveryDialog'; dialog.className = 'discovery-dialog';
   dialog.setAttribute('aria-labelledby', 'discoveryTitle');
   dialog.innerHTML = `<div class="discovery-toolbar"><span id="discoveryBadge"></span><button type="button" id="discoveryLanguage"></button><button type="button" id="discoveryClose"></button></div>
+    <div class="relic" aria-hidden="true"><i></i><b>✦</b></div>
     <h2 id="discoveryTitle" tabindex="-1"></h2><p id="discoveryIntro"></p>
+    <details id="passage"><summary id="bonusTitle"></summary>
+      <p id="bonusHelp"></p><div class="beam"><span aria-hidden="true">✦</span><div class="light-grid"></div><span aria-hidden="true">✦</span></div>
+      <output></output><button type="button"></button>
+    </details>
     <div class="discovery-animation"><div id="discoveryPicture" aria-hidden="true"></div><p id="discoveryCaption" aria-live="polite" aria-atomic="true"></p></div>
     <div class="discovery-controls"><button type="button" id="discoveryPrevious"></button><span id="discoveryStep"></span><button type="button" id="discoveryNext"></button><button type="button" id="discoveryPlay"></button></div>
     <h3 id="discoveryIdeaLabel"></h3><p id="discoveryIdea"></p><aside><strong id="discoveryQuestionLabel"></strong><p id="discoveryQuestion"></p></aside>
@@ -416,7 +421,11 @@
   let complete = false, step = 0, timer = null;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   function stop() { clearTimeout(timer); timer = null; }
+  const bonus = window.OrionPassage?.attach($('passage'),t,()=>{stop();paint();});
   function paint() {
+    $('bonusTitle').textContent=t('Bonus · Light the hidden passage','額外挑戰 · 點亮密道');
+    $('bonusHelp').textContent=t('Tap a tile to turn it clockwise. Guide light from the middle left to the middle right.','輕按方格，讓它順時針轉動。把星光從左邊中間引到右邊中間。');
+    bonus?.paint();
     $('discoveryBadge').textContent = t('DISCOVERY UNLOCKED', '解開新知識');
     $('discoveryLanguage').textContent = t('繁體中文', 'English');
     $('discoveryLanguage').setAttribute('aria-label', t('Read in Traditional Chinese', '以英文閱讀'));
@@ -446,8 +455,8 @@
   }
   function open() {
     if (!complete || dialog.open) return;
-    stop(); step = 0; dialog.showModal();
-    if (!reduced.matches) tick();
+    stop(); step = 0; dialog.showModal(); dialog.scrollTop=0;
+    if (!reduced.matches && !$('passage').open) tick();
     paint(); $('discoveryTitle').focus();
   }
   function close() { stop(); dialog.close(); if (complete) reopen.focus(); }
@@ -464,7 +473,7 @@
   window.OrionDiscovery = {
     update(value) {
       const wasComplete = complete; complete = Boolean(value); reopen.hidden = !complete;
-      if (!complete) { stop(); if (dialog.open) dialog.close(); }
+      if (!complete) { bonus?.reset(); stop(); if (dialog.open) dialog.close(); }
       else if (!wasComplete) queueMicrotask(open);
     }
   };

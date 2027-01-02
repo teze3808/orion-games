@@ -270,3 +270,7 @@ Both bells chime at minute zero. Move the clock through whole minutes and find t
 
 ## The Pixelwright’s Workshop / 像素工坊 — 2026-11-12
 Decode a three-row plan, repair two flipped tiles and encode a reference mosaic. All nine positions must match at each stage to earn Pixelweave / 織像. Six saved journeys use mission ID `pixels` and sigil ID `pixelweave`.
+
+## Interactive adventures
+Design for Orion’s first minute. Put the latest playable entry first in dist/missions.js with its cover filename for Today’s adventure. Keep the collection collapsible and play immediately accessible. Check recent releases and vary the core play mechanic. Give Orion a meaningful action on a visible object within the first phone screen. Let him build, steer, connect, rearrange, or experiment, with immediate visible cause and effect in the scene, undo or free retry and a short goal. Avoid relying on a static illustration with a table, sliders or answer buttons alone. Make touch, keyboard and reduced-motion play equivalent. Integrate a story-specific animated payoff and the shared discovery chest. Include solvable non-repeating randomized replays and an optional extra challenge tied to the learning concept in addition to the shared bonus. Keep rewards independent of bonuses. Verify first-screen play, visible changes, replay variety, bonus solvability and celebration on phone and desktop in both languages.
+Include shared/passage.js before shared/discovery.js. Keep the cover field and test with node tests/passage.cjs.

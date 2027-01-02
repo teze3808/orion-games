@@ -33,6 +33,9 @@ function render(){
   byId('progress').textContent=t('Chart pieces','天圖碎片')+' · '+(stage+Number(solved))+' / 3';
   byId('progress').parentElement.classList.toggle('complete',complete);
   const current=position(),left=limit()-moves.length;
+  byId('craft').style.left=(current+.5)*100/6+'%';
+  byId('islands').innerHTML=Array.from({length:6},(_,i)=>
+    '<b class="'+(i===current?'aboard ':'')+(i===limit()?'port':'')+'">'+island(i)+'</b>').join('');
   const keyName=k=>k?t('Moon','月亮'):t('Sun','太陽');
   const rows=[0,1,2,3,4,5].sort((a,b)=>island(a).localeCompare(island(b)));
   byId('routes').innerHTML=rows.map(i=>'<tr class="'+(i===current?'here':'')+'"><th scope="row">'+(i===current?'▶ ':'')+island(i)+'</th><td>'+island(step(i,0))+'</td><td>'+island(step(i,1))+'</td></tr>').join('');

@@ -381,3 +381,9 @@ Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs
 ## 2027-01-02 — The Cloud Palace Laboratory / 雲宮實驗室
 
 [The Cloud Palace Laboratory](dist/games/orion-phases/) explores melting and boiling points through virtual tests.
+
+### Play immediately
+
+[Today's adventure](https://orion-lost-city.teze3808.com/) features the newest playable mission. Try Surprise me, search in either language, or open My sigils to view or reset your collection. Finish any mission to play the optional light passage. Rotate the tiles and light a route between the stars. Shuffle for another board.
+
+Try the temperature dial in Cloud Palace, steer the Sunrise Airship or balance a diagram in the Atomkeeper’s Forge and regroup its atoms.

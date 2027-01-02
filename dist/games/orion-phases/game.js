@@ -7,6 +7,8 @@ let variant=OrionProgress.variant('phases'),savedVariant=variant,savedTarget=Ori
 let stage=0, hintDepth=0, choice=-1;
 let solved=false, cluesOpen=false, saveFailed=false, checked=false;
 const tests=new Set();
+let lastTest=-1;
+byId('heat').oninput=()=>act(Number(byId('heat').value),true);
 const cards=()=>[
   [[0,60],[20,60],[40,60]],
   [[0,20],[0,40],[0,60]],
@@ -22,6 +24,7 @@ const candidates=()=>[0,1,2].filter(k=>[...tests].every(i=>phase(k,i)===phase(ta
 const matches=()=>choice===target()&&candidates().length===1;
 function resetPanel(){
   tests.clear();
+  lastTest=-1;
   choice=-1;
   hintDepth=0;
   solved=cluesOpen=checked=saveFailed=false;
@@ -29,7 +32,7 @@ function resetPanel(){
 }
 function act(i,trial){
   if(solved||![0,1,2].includes(i))return;
-  if(trial)tests.add(i);
+  if(trial){tests.add(i);lastTest=i;}
   else choice=i;
   checked=false;
   render();
@@ -41,6 +44,12 @@ function render(){
   byId('progress').textContent=t('Labels restored','已復原的標籤')+' · '+(stage+Number(solved))+' / 3';
   byId('progress').parentElement.classList.toggle('complete',complete);
   const labels='ABC', states=[t('Solid','固體'),t('Liquid','液體'),t('Gas','氣體')];
+  const dial=byId('heat'),state=lastTest<0?-1:phase(target(),lastTest);
+  dial.disabled=solved;
+  dial.value=lastTest<0?1:lastTest;
+  dial.setAttribute('aria-valuetext',temperature(Number(dial.value))+' °C');
+  byId('vessel').className=['solid','liquid','gas'][state]||'sealed';
+  byId('dialText').textContent=lastTest<0?t('Set a temperature','設定溫度'):temperature(lastTest)+' °C · '+states[state];
   byId('cards').innerHTML=cards().map(([m,b],i)=>'<tr><th scope="row">'+labels[i]+'</th><td>'+m+' °C</td><td>'+b+' °C</td></tr>').join('');
   byId('goal').textContent=[t('The jade vial','翡翠瓶'),t('The amber vial','琥珀瓶'),t('The violet vial','紫晶瓶')][stage];
   for(let i=0;i<3;i++){

@@ -10,10 +10,40 @@ function totals(){const q=puzzle(),out=[{},{}];q.terms.forEach((m,i)=>Object.ent
 function balanced(){const [a,b]=totals();return [...new Set([...Object.keys(a),...Object.keys(b)])].every(e=>a[e]===b[e]);}
 function gcd(a,b){return b?gcd(b,a%b):a;}
 function correct(){return counts.every(n=>Number.isInteger(n)&&n>=1&&n<=6)&&balanced()&&counts.reduce(gcd)===1;}
-function resetPanel(){counts=[1,1,1];hintDepth=0;solved=cluesOpen=saveFailed=checked=false;render();}
-function change(i,delta){if(solved||!Number.isInteger(i)||i<0||i>2||![-1,1].includes(delta))return;counts[i]=Math.max(1,Math.min(6,counts[i]+delta));checked=false;render();}
+function resetPanel(){after=false;counts=[1,1,1];hintDepth=0;solved=cluesOpen=saveFailed=checked=false;render();}
+function change(i,delta){if(solved||!Number.isInteger(i)||i<0||i>2||![-1,1].includes(delta))return;after=false;counts[i]=Math.max(1,Math.min(6,counts[i]+delta));checked=false;render();}
 function formula(s){return s.replace(/(\d+)/g,'<sub>$1</sub>');}
-function render(){const q=puzzle(),complete=solved&&stage===2,[a,b]=totals();window.OrionDiscovery?.update(complete);
+let after=false;
+function paintModel(){
+  byId('model').hidden=!balanced();
+  if(!balanced())return;
+  const {terms,split}=puzzle();
+  const groups=[];
+  terms.forEach((m,i)=>{
+    if((i>=split)!==after)return;
+    const atoms=Object.entries(molecules[m]).map(([element,n])=>
+      ('<i class="atom '+element+'">'+element+'</i>').repeat(n)).join('');
+    for(let k=0;k<counts[i];k++)groups.push('<span>'+atoms+'</span>');
+  });
+  byId('groups').innerHTML=groups.join('');
+  byId('moment').textContent=after?t('After','反應後'):t('Before','反應前');
+  byId('regroup').textContent=after?t('Show starting groups','重看原來的分組'):t('Regroup atoms','重新組合原子');
+}
+byId('regroup').onclick=()=>{
+  if(!balanced())return;
+  const beads=()=>Array.from(byId('groups').querySelectorAll('i'));
+  const positions={};
+  for(const atom of beads())(positions[atom.textContent]??=[]).push(atom.getBoundingClientRect());
+  after=!after;
+  paintModel();
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  for(const atom of beads()){
+    const start=positions[atom.textContent].shift(),end=atom.getBoundingClientRect();
+    atom.animate?.([{transform:'translate('+(start.left-end.left)+'px,'+(start.top-end.top)+'px)'},{transform:'none'}],
+      {duration:850,easing:'ease-in-out'});
+  }
+};
+function render(){paintModel();const q=puzzle(),complete=solved&&stage===2,[a,b]=totals();window.OrionDiscovery?.update(complete);
 document.title=t('The Atomkeeper’s Forge · Orion','原子守護者的工坊 · Orion');
 byId('progress').textContent=t('Tablets restored','已修復石板')+' · '+(stage+Number(solved))+' / 3';byId('progress').parentElement.classList.toggle('complete',complete);byId('stageTitle').textContent=t('Tablet ','石板 ')+(stage+1);
 byId('board').innerHTML=q.terms.map((m,i)=>{const side=i<q.split?t('Before','反應前'):t('After','反應後');const beads=Object.entries(molecules[m]).flatMap(([e,n])=>Array(n).fill('<i class="atom '+e+'">'+e+'</i>')).join('');return '<div class="term" data-formula="'+m+'" data-side="'+(i<q.split?0:1)+'"><div class="term-title"><small>'+side+'</small><b>'+formula(m)+'</b><span class="molecule" aria-hidden="true">'+beads+'</span></div><div class="counter"><button data-index="'+i+'" data-delta="-1" aria-label="'+t('Remove one ','減少一個 ')+m+' · '+side+'" '+(solved||counts[i]===1?'disabled':'')+'>−</button><output aria-label="'+t('Number of molecules','分子數目')+'">'+counts[i]+'</output><button data-index="'+i+'" data-delta="1" aria-label="'+t('Add one ','增加一個 ')+m+' · '+side+'" '+(solved||counts[i]===6?'disabled':'')+'>+</button></div></div>';}).join('');

@@ -52,3 +52,36 @@ header{gap:12px;letter-spacing:.1em}.header-controls{display:flex;gap:10px;align
 /* Completed missions recede, but remain available for replay. */
 .mission.available.collected{background:linear-gradient(145deg,#142725,#0b1c20);border-color:#45524b;filter:brightness(.72) saturate(.6)}
 .mission.available.collected:hover,.mission.available.collected:focus-within{filter:none;border-color:#b49860}
+
+#spotlight{display:grid;position:relative;isolation:isolate;overflow:hidden;border-radius:22px;border:1px solid #d4b478;text-decoration:none;background:#10282c;box-shadow:0 18px 56px #0005}
+#spotlight img,#spotlight:before{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-2}
+#spotlight:before{content:"";background:linear-gradient(90deg,#061d24 0%,#061d24ed 24%,transparent 75%);z-index:-1}
+#spotlight div{padding:clamp(22px,4vw,52px);max-width:min(52%,560px)}
+#spotlight h1{font-size:clamp(34px,4vw,56px);line-height:1.03;color:#fff1ce;margin:12px 0}
+#spotlight p{line-height:1.45;text-shadow:0 1px 6px #000}
+#spotlight b,.picks button{background:linear-gradient(#ffe4a2,#eab659);color:#172927;border-radius:30px;padding:13px 26px;display:inline-block;font-weight:750}
+#spotlight:hover b,.picks button:hover{background:#fff0bd}
+.picks,.finder{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0}
+.picks a,.picks button,.finder input[type=search],.finder label{font:600 15px system-ui;flex:1;min-height:46px;cursor:pointer;padding:12px;border:1px solid #c0a46d;border-radius:12px;text-align:center;text-decoration:none}
+.picks a,.finder input[type=search],.finder label{background:#102c31f5;color:#ffe4aa}
+.finder input[type=search]{text-align:left;cursor:text;min-width:0;flex:2;color:white}
+.finder input::placeholder{color:#c0d0ca}
+.finder label{flex:none}
+.picks a:hover,summary:hover{color:white;background:#265050}
+#collection{padding:0 16px;margin-bottom:20px}
+#collection summary{cursor:pointer;color:#ffe0a1;padding:14px 0}
+#collection .reset-sigils{margin:14px 0}
+#matches:empty,.mission[hidden]{display:none}
+.overview-heading,#matches{text-shadow:0 2px 5px #000;background:#091f24de;padding:6px 14px;border-radius:10px}
+#availability{font-size:14px}
+:focus-visible{outline:3px solid #9efce6;outline-offset:3px}
+@media(max-width:740px){
+ main{padding:0 12px}header{padding:12px 0;font-size:12px;gap:4px}
+ #spotlight img{height:210px;object-position:50% 50%}
+ #spotlight:before{background:linear-gradient(transparent 95px,#10282c 208px)}
+ #spotlight div{padding:164px 18px 18px;max-width:none}
+ #spotlight h1{font-size:30px;margin:8px 0}
+ #spotlight p{font-size:16px;margin:10px 0 14px}
+ .picks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .finder label,.finder input[type=search]{flex:1 1 145px;font-size:14px;padding:10px 6px}
+}
