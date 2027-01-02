@@ -70,42 +70,42 @@
     dialog::backdrop{background:#020f19de;backdrop-filter:blur(5px)}
     header{padding:10px 14px;background:#0a1d28;position:sticky;top:0;z-index:2}
     strong{font:650 18px/1.2 Georgia,serif;color:#ffe0a1}
-    #art{width:min(96vw,150dvh);background:#09171f}
-    #art img{display:block;width:100%;max-height:calc(94dvh - 72px);object-fit:contain}
+    #quest-art{width:min(96vw,150dvh);background:#09171f}
+    #quest-art img{display:block;width:100%;max-height:calc(94dvh - 72px);object-fit:contain}
     article{padding:14px;background:linear-gradient(#0c2330b8,#0c2330 52%),url("${src}") center top/100% auto no-repeat}
     p{margin:0 0 12px;text-shadow:0 1px 4px black;font-weight:600}
-    #screen{background:linear-gradient(125deg,#0b1d26ed,#143d44f5);box-shadow:inset 0 0 24px #02161d87;border:1px solid #76a69e;border-radius:16px;padding:14px 6px;text-align:center;overflow-wrap:anywhere}
+    #quest-screen{background:linear-gradient(125deg,#0b1d26ed,#143d44f5);box-shadow:inset 0 0 24px #02161d87;border:1px solid #76a69e;border-radius:16px;padding:14px 6px;text-align:center;overflow-wrap:anywhere}
     output{display:block;color:#a2f6df;white-space:pre-wrap;font:600 clamp(16px,4.4vw,21px)/1.42 ui-monospace,monospace}
-    #keys{display:grid;gap:8px;margin:12px 0}
-    #keys button{min-width:0;min-height:50px;font-size:17px;overflow-wrap:anywhere;background:linear-gradient(#2a5864,#153240);color:#fff6df;box-shadow:0 3px #031620}
-    #keys button:hover,#keys button.on{background:#9ff1d9;color:#09292a}
-    #keys button:active{transform:translateY(2px)}
-    #feedback{font-weight:bold;color:#ffe398;text-align:center;margin:12px 0}
+    #quest-keys{display:grid;gap:8px;margin:12px 0}
+    #quest-keys button{min-width:0;min-height:50px;font-size:17px;overflow-wrap:anywhere;background:linear-gradient(#2a5864,#153240);color:#fff6df;box-shadow:0 3px #031620}
+    #quest-keys button:hover,#quest-keys button.on{background:#9ff1d9;color:#09292a}
+    #quest-keys button:active{transform:translateY(2px)}
+    #quest-feedback{font-weight:bold;color:#ffe398;text-align:center;margin:12px 0}
     footer{flex-wrap:wrap}
     .gold{background:linear-gradient(#ffeaba,#e6b963);color:#14232a}
     .gold:hover{background:#fff2bf}
     input{width:94%;margin:0 auto;display:block;accent-color:#ffd785;height:42px;cursor:grab}
     [hidden]{display:none!important}
-    #keys.tiles{gap:4px;max-width:250px;margin:12px auto;touch-action:none}
-    #keys.tiles button{aspect-ratio:1;font-size:18px;padding:3px}
-    #keys.tiles button.on{background:radial-gradient(#fff9c8,#e7ac46);box-shadow:0 0 15px #ffd66b55}
-    #visual svg [data-move]{cursor:pointer;pointer-events:all}
+    #quest-keys.tiles{gap:4px;max-width:250px;margin:12px auto;touch-action:none}
+    #quest-keys.tiles button{aspect-ratio:1;font-size:18px;padding:3px}
+    #quest-keys.tiles button.on{background:radial-gradient(#fff9c8,#e7ac46);box-shadow:0 0 15px #ffd66b55}
+    #quest-visual svg [data-move]{cursor:pointer;pointer-events:all}
     svg{display:block;width:100%;height:80px;margin:0 auto 8px}
-    .won #screen{border-color:#f8ce72;box-shadow:0 0 24px #ffbf4c55}
+    .won #quest-screen{border-color:#f8ce72;box-shadow:0 0 24px #ffbf4c55}
     @media(prefers-reduced-motion:no-preference){
-      .won #feedback{animation:shine .6s ease-out}
+      .won #quest-feedback{animation:shine .6s ease-out}
       @keyframes swing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}} @keyframes shine{from{transform:scale(.8);opacity:0}}
     }
   </style>
-  <nav><button id="start"></button><button id="zoom">⛶</button></nav>
-  <dialog id="art" aria-labelledby="caption"><header><strong id="caption"></strong><button>×</button></header><img alt=""></dialog>
-  <dialog id="trial" aria-labelledby="title"><header><strong id="title"></strong><button id="lang"></button><button>×</button></header>
-    <article><p id="goal"></p><div id="screen"><div id="visual" aria-hidden="true"></div><output></output><input hidden type="range"></div>
-    <div id="feedback" role="status"></div><div id="keys"></div>
-    <footer><button id="undo">↶</button><button id="reset"></button><button class="gold" id="back"></button></footer></article>
+  <nav><button id="quest-start"></button><button id="quest-zoom">⛶</button></nav>
+  <dialog id="quest-art" aria-labelledby="quest-caption"><header><strong id="quest-caption"></strong><button>×</button></header></dialog>
+  <dialog id="quest-trial" aria-labelledby="quest-title"><header><strong id="quest-title"></strong><button id="quest-lang"></button><button>×</button></header>
+    <article><p id="quest-goal"></p><div id="quest-screen"><div id="quest-visual" aria-hidden="true"></div><output></output><input hidden type="range"></div>
+    <div id="quest-feedback" role="status"></div><div id="quest-keys"></div>
+    <footer><button id="quest-undo">↶</button><button id="quest-reset"></button><button class="gold" id="quest-back"></button></footer></article>
   </dialog>`;
   const $=s=>root.querySelector(s);
-  const art=$('#art'),panel=$('#trial'),keys=$('#keys'),history=[];
+  const art=$('#quest-art'),panel=$('#quest-trial'),keys=$('#quest-keys'),history=[];
   let g=OrionTrials[id](t),state=g.start;
   const slider=$('input');
   if(g.scale){
@@ -113,7 +113,7 @@
     slider.hidden=false;
     slider.oninput=()=>{if(!g.win(state))update(Number(slider.value))};
   }
-  $('#visual').onclick=e=>{
+  $('#quest-visual').onclick=e=>{
     const action=e.target.closest('[data-move]');
     if(action)play(Number(action.dataset.move));
   };
@@ -142,28 +142,28 @@
     g=OrionTrials[id](t);
     const won=g.win(state);
     const title=document.querySelector('h1')?.textContent.trim()||document.title;
-    $('#caption').textContent=title;
-    $('#art img').alt=scene.getAttribute('aria-label')||title;
-    $('#zoom').ariaLabel=$('#zoom').title=t('See full artwork','欣賞完整畫作');
-    $('#start').textContent=(won?'✓ ':'✦ ')+t('Side quest','支線挑戰');
-    $('#title').textContent=t('Side quest','支線挑戰');
-    $('#lang').textContent=t('繁中','EN');
-    $('#lang').ariaLabel=t('Switch to Traditional Chinese','切換至英文');
+    $('#quest-caption').textContent=title;
+    if(art.open)art.querySelector('img').alt=scene.getAttribute('aria-label')||title;
+    $('#quest-zoom').ariaLabel=$('#quest-zoom').title=t('See full artwork','欣賞完整畫作');
+    $('#quest-start').textContent=(won?'✓ ':'✦ ')+t('Side quest','支線挑戰');
+    $('#quest-title').textContent=t('Side quest','支線挑戰');
+    $('#quest-lang').textContent=t('繁中','EN');
+    $('#quest-lang').ariaLabel=t('Switch to Traditional Chinese','切換至英文');
     for(const b of root.querySelectorAll('header button:last-child'))b.ariaLabel=t('Close','關閉');
-    $('#goal').textContent=g.goal;
+    $('#quest-goal').textContent=g.goal;
     $('output').textContent=g.view(state);
-    $('#visual').innerHTML=diagram(id,state);
+    $('#quest-visual').innerHTML=diagram(id,state);
     if(g.scale){
       slider.value=state;
       slider.ariaLabel=g.goal;
       slider.setAttribute('aria-valuetext',g.view(state));
       slider.disabled=!!won;
     }
-    $('#undo').ariaLabel=$('#undo').title=t('Undo last move','撤銷上一步');
-    $('#undo').disabled=!history.length;
-    $('#reset').textContent=t('Try again','再試一次');
-    $('#back').textContent=t('Main mission →','主線任務 →');
-    $('#feedback').textContent=won?t('✦ Solved! Return to the main mission for its sigil.','✦ 成功了！回到主線任務收集符印。'):'';
+    $('#quest-undo').ariaLabel=$('#quest-undo').title=t('Undo last move','撤銷上一步');
+    $('#quest-undo').disabled=!history.length;
+    $('#quest-reset').textContent=t('Try again','再試一次');
+    $('#quest-back').textContent=t('Main mission →','主線任務 →');
+    $('#quest-feedback').textContent=won?t('✦ Solved! Return to the main mission for its sigil.','✦ 成功了！回到主線任務收集符印。'):'';
     panel.classList.toggle('won',!!won);
     const labels=typeof g.keys==='function'?g.keys(state):g.keys;
     keys.style.gridTemplateColumns='repeat('+g.cols+',minmax(0,1fr))';
@@ -192,18 +192,25 @@
       state=next;
     }
     paint();
-    if(unchanged)$('#feedback').textContent=t('Try another move or undo.','試試其他操作，或撤銷上一步。');
-    if(g.win(state))$('#back').focus();
+    if(unchanged)$('#quest-feedback').textContent=t('Try another move or undo.','試試其他操作，或撤銷上一步。');
+    if(g.win(state))$('#quest-back').focus();
     else if(!root.activeElement)keys.firstChild.focus();
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
-      $('#screen').animate([{transform:'scale(.975)',filter:'brightness(1.45)'},{transform:'none',filter:'none'}],{duration:300});
+      $('#quest-screen').animate([{transform:'scale(.975)',filter:'brightness(1.45)'},{transform:'none',filter:'none'}],{duration:300});
   }
-  $('#start').onclick=()=>{paint();panel.showModal();panel.scrollTop=0};
-  $('#zoom').onclick=()=>{$('#art img').src=src;art.showModal()};
-  $('#lang').onclick=()=>OrionI18n.set(OrionI18n.lang==='en'?'zh-Hant':'en');
-  $('#undo').onclick=()=>{if(history.length)state=history.pop();paint()};
-  $('#reset').onclick=()=>{history.length=0;state=g.start;paint();keys.firstChild.focus()};
-  $('#back').onclick=()=>panel.close();
+  $('#quest-start').onclick=()=>{paint();panel.showModal();panel.scrollTop=0};
+  $('#quest-zoom').onclick=()=>{
+    const picture=new Image();
+    picture.src=src;
+    picture.alt=scene.getAttribute('aria-label')||$('#quest-caption').textContent;
+    art.append(picture);
+    art.showModal();
+    art.onclose=()=>picture.remove();
+  };
+  $('#quest-lang').onclick=()=>OrionI18n.set(OrionI18n.lang==='en'?'zh-Hant':'en');
+  $('#quest-undo').onclick=()=>{if(history.length)state=history.pop();paint()};
+  $('#quest-reset').onclick=()=>{history.length=0;state=g.start;paint();keys.firstChild.focus()};
+  $('#quest-back').onclick=()=>panel.close();
   for(const d of [art,panel])d.querySelector('header button:last-child').onclick=()=>d.close();
   window.addEventListener('orion-language',paint);
   paint();
