@@ -722,3 +722,9 @@ The first playable registry entry supplies Today's adventure. Set its cover to a
 After success, the shared discovery dialog opens a brass chest and offers a randomized light-path puzzle. Rotate tiles clockwise to connect the two stars. The bonus has no storage, timer or sigil requirement. Keep passage.js before discovery.js and test the bonus on new pages. Run node tests/passage.cjs to verify connected solutions and asset integration.
 
 The laboratory dial selects the same three equilibrium tests as the buttons. The airship tracks the existing transition table. The forge lets players regroup balanced atoms without changing the coefficient test.
+
+## Side quests and topic guide
+
+Each of the 104 missions through Cloud Palace has a distinct optional micro-puzzle. The page loads shared/trials.js and shared/explorer.js after its main scripts. The key is the folder suffix, also used in body.dataset.mission. Core gameplay, hints, earned sigils and collection reset remain independent. The in-memory side quest supports undo, retry and bilingual play. It stays intact when closed and resets on page reload. No new storage keys.
+
+The live topic guide uses the registry and activity goals. Run node tools/topics.cjs after registry changes to refresh the bilingual CSV. Test reachability and language equivalence with node tests/trials.cjs. The --paths option emits one set of moves per quest for browser testing. Check the full image viewer, mobile cropping, touch and keyboard operation and return to the original game.

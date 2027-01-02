@@ -85,3 +85,4 @@ header{gap:12px;letter-spacing:.1em}.header-controls{display:flex;gap:10px;align
  .picks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
  .finder label,.finder input[type=search]{flex:1 1 145px;font-size:14px;padding:10px 6px}
 }
+@media(max-width:740px){.picks a:last-child{grid-column:1/-1}}

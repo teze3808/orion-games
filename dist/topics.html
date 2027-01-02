@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="Orion’s topic guide" data-zh="Orion 的學習主題一覽"></title>
+<link rel="icon" href="shared/favicon.svg"><link rel="stylesheet" href="hub.css?v=guide1">
+<style>
+#language{background:#102c31;color:#fff4d9;border-radius:10px;padding:10px}#catalog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;padding:0;list-style:none}
+#catalog a{background:#09242af7;border:1px solid #687767;border-radius:14px;padding:18px;display:block;text-decoration:none;height:100%;line-height:1.5}
+#catalog a:hover{border-color:gold;background:#15393c}
+#catalog b{display:block;font:600 22px Georgia,serif;margin:8px 0;color:#fff3ce}
+#catalog small{color:#9fe6d9}#catalog span{color:#f0c885;font-size:15px}
+#catalog p{margin:6px 0;line-height:1.4}#catalog li{break-inside:avoid}
+@media print{body:before,header,.finder{display:none}#catalog{display:block}#catalog a{height:auto;border:0;padding:3px}*{background:white!important;color:black!important}}
+</style></head>
+<body><main>
+<header><a href="./" data-en="← Mission map" data-zh="← 任務地圖"></a><select id="language" aria-label="Language / 語言"><option value="en">English</option><option value="zh-Hant">繁體中文</option></select></header>
+<h1 class="mission-heading" data-en="What can I discover?" data-zh="我可以探索甚麼？"></h1>
+<div class="finder"><input id="search" type="search" aria-label="Search / 搜尋" data-i18n-attr="placeholder" data-en="Search games, topics or activities" data-zh="搜尋遊戲、主題或活動"></div>
+<div class="overview-heading"><div id="count" role="status"></div> <a download href="orion-topics.csv" data-en="Download bilingual list (CSV)" data-zh="下載雙語清單（CSV）"></a></div><ol id="catalog"></ol>
+</main><script src="shared/i18n.js"></script><script src="missions.js?v=guide1"></script>
+<script src="shared/trials.js?v=1"></script>
+<script>
+const field=document.querySelector('#search'), t=OrionI18n.t;
+function show(){
+ const games=ORION_MISSIONS.filter(m=>m.href).map(m=>{
+   const id=m.href.split('/')[1].slice(6), activity=OrionTrials[id]?.(t).goal;
+   const topic=t(...m.topic.split(' / '));
+   if(![m.english,m.title,m.topic,activity].join(' ').toLowerCase().includes(field.value.trim().toLowerCase()))return '';
+   return `<li><a href="${m.href}"><small>${m.symbol}　${topic}</small><b>${t(m.english,m.title)} ↗</b><p>${activity||t(m.storyEnglish,m.story)}</p><span>${t('Play','開始探索')} →</span></a></li>`;
+ }).filter(Boolean);
+ document.querySelector('#count').textContent=t(`${games.length} missions`,`${games.length} 個任務`);
+ document.querySelector('#catalog').innerHTML=games.join('');
+}
+field.addEventListener('input',show);window.addEventListener('orion-language',show);OrionI18n.apply();
+</script></body></html>

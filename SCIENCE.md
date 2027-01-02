@@ -512,3 +512,11 @@ Model assumptions: no births/deaths/immigration/emigration between samples; mark
 ### Visual models for Cloud Palace and the Atomkeeper’s Forge
 
 The dial chooses three separate equilibrium observations at the same pressure. The six moving dots distinguish ordered, pooled and dispersed states qualitatively. Spacing, speed and density are illustrative. The forge pairs atoms of the same element across a balanced equation. The motion illustrates conservation and regrouping only. Paths and timing do not represent a reaction mechanism. Both use the sources and constraints in the original mission notes above.
+
+## Side quest model notes
+
+The short tasks use the same subject references as their parent missions. Values and icons are illustrative. Each experiment is virtual. Diagrams show changes and comparisons and omit scale unless a unit is given.
+
+The transit uses a uniform disc and an idealized flat dip of one percent during full overlap. Partial ingress and egress are omitted. Light travel assumes travel in vacuum. The clock task uses a fixed UTC+8 offset. The day cycle assumes equal day and night. The dew example assumes a fixed dew point. The seismic and echo examples assume constant speeds and direct paths. The pendulum uses the small-angle period ratio. The force models ignore friction and losses. The graph of the lever illustrates torque direction. Pressure assumes equal load distribution.
+
+The diffusion example approaches equal average concentrations in fixed steps. Individual molecules continue moving at equilibrium. Osmosis assumes equal pressures and equal solute units that cannot cross the membrane. Changes in pressure and nonideal solution behaviour are omitted. The quadrat task explores how selecting plots can change a sample mean. Deliberately matching a target mean would bias a survey. Tagged fish are assumed well mixed in a closed population. The three fish groups represent counts in a diagram. No animals change species. The plant setup controls water and light with all other conditions treated as equal.

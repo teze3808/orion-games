@@ -387,3 +387,9 @@ Mission 100, [The Hundred Doors](dist/games/orion-doors/), explores factor pairs
 [Today's adventure](https://orion-lost-city.teze3808.com/) features the newest playable mission. Try Surprise me, search in either language, or open My sigils to view or reset your collection. Finish any mission to play the optional light passage. Rotate the tiles and light a route between the stars. Shuffle for another board.
 
 Try the temperature dial in Cloud Palace, steer the Sunrise Airship or balance a diagram in the Atomkeeper’s Forge and regroup its atoms.
+
+### [Topic guide](https://orion-lost-city.teze3808.com/topics.html)
+
+Search by subject or title and open any game directly. The [bilingual CSV](https://orion-lost-city.teze3808.com/orion-topics.csv) includes each title, teaching topic, activity and playable link.
+
+Select **✦ Side quest / 支線挑戰** on a mission picture to practise its idea in a short, separate puzzle. Use the opposite corner to see the original artwork in full. Close either view to continue the main mission. The main mission awards the sigil.
