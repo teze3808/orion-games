@@ -2,8 +2,8 @@
 
 Treasure and mystery games for learning mathematics, computing, chemistry, biology, engineering, and broader science, in one repository.
 
-- [Mission hub](https://orion-lost-city.onrender.com/)
-- [Treasure Gate — hash collisions](https://orion-lost-city.onrender.com/games/orion-hash/)
+- [Mission hub](https://orion-lost-city.teze3808.com/)
+- [Treasure Gate — hash collisions](https://orion-lost-city.teze3808.com/games/orion-hash/)
 
 ```text
 dist/
@@ -15,7 +15,7 @@ dist/
 
 English and Traditional Chinese are supported throughout. Progress and language are saved in the same browser. The hub can reset the collection with confirmation. The hash mission awards the Echo Sigil on any successful opening; resetting all sigils in the hub changes its target hash.
 
-Clone normally; there are no submodules. Run `python3 -m http.server 8765 --directory dist`. Push `main` to auto-deploy the entire site through Render after its build-time regression checks. Run `node tests/language-and-rewards.cjs` for behavior checks.
+Clone normally; there are no submodules. Run `python3 -m http.server 8765 --directory dist`. Push `main` to auto-deploy the entire site through Cloudflare Pages after its build-time regression checks. Run `node tests/language-and-rewards.cjs` for behavior checks.
 
 Read [PROJECT.md](PROJECT.md) for the story and architecture, and [AGENTS.md](AGENTS.md) for development rules. The initial collection is complete: 26 games are playable. [The next ten-mission roadmap](ROADMAP.md) adds new adventures across eight subject areas; Sunken Harbour, Nectar Courier, Mosaic Treasury, Crystal Spring, Whispering Archive, Moonkeeper’s Observatory and Sky Crane are released and three plans remain. Add each future game under `dist/games/` and reuse `dist/shared/`.
 
@@ -27,19 +27,19 @@ The shared progress record also includes `hashTarget` (integer 0–9; legacy rec
 ## Passcode clearing
 After submitting a code, clear the input after two seconds without resetting the puzzle, result, or reward. New typing/keypad input cancels the pending clear so it never erases a fresh attempt. There is no in-game Restart adventure button. Relock keeps the current puzzle; only the hub’s full collection reset requests a different saved target.
 
-- [The Moonlit Letter — Caesar cipher](https://orion-lost-city.onrender.com/games/orion-cipher/)
+- [The Moonlit Letter — Caesar cipher](https://orion-lost-city.teze3808.com/games/orion-cipher/)
 
 Run `node tests/cipher.cjs` for the three-stage cipher, language, rewards and reset checks. Daily mission history is in [RELEASES.md](RELEASES.md).
 
-- [The Counterweight Vault — levers and balance](https://orion-lost-city.onrender.com/games/orion-levers/)
+- [The Counterweight Vault — levers and balance](https://orion-lost-city.teze3808.com/games/orion-levers/)
 
 Three missions are now playable. Run `node tests/levers.cjs` for prediction, lever physics, distinct solutions, bilingual state, and progress checks. See [SCIENCE.md](SCIENCE.md) for science sources and model limitations.
 
-- [The Crystal Alchemist’s Workshop — separating mixtures](https://orion-lost-city.onrender.com/games/orion-mixtures/)
+- [The Crystal Alchemist’s Workshop — separating mixtures](https://orion-lost-city.teze3808.com/games/orion-mixtures/)
 
 Run `node tests/mixtures.cjs` for chemistry, wrong-order retries, bilingual state, rewards and storage checks. Five missions are playable.
 
-- [The Starlight Tower — binary place value](https://orion-lost-city.onrender.com/games/orion-binary/)
+- [The Starlight Tower — binary place value](https://orion-lost-city.teze3808.com/games/orion-binary/)
 
 Run `node tests/binary.cjs` for all 16 lamp patterns, encoding/decoding challenges, invalid answers, bilingual state, rewards and reset checks.
 
@@ -68,11 +68,11 @@ Reset all sigils now atomically changes the hash target and a persistent variant
 Variant banks: Moonlit Letter (10 message/shift sets), Starlight Tower (10 number sets), Counterweight Vault (5 solvable load sets, each with two or more final balanced designs), Crystal Workshop (3 material/collection-goal sets), Sleeping Seed Vault (2 contrasting comparison sets). Hints, pictured goals and success checks derive from the selected set in both languages. Science variants reuse the documented material properties and bean model; they change experimental conditions or collection goals, not scientific rules. Taking a fresh chemistry sample retries the current problem; relocking the hash gate retains the puzzle for collision exploration. Future games must provide non-repeating reset variants, solvability checks, and generated hints before publication.
 
 ## The Mist Keeper / 霧海守望者
-[Play the numbered sea-cave mystery](https://orion-lost-city.onrender.com/games/orion-mist/). Learn ordered search and discover binary search through higher/lower clues across three shores. Earn the Mist / 迷霧 sigil; eight new-question sets support replay and reset. Seven missions are playable; six remain planned. Tests: `node tests/mist.cjs`.
+[Play the numbered sea-cave mystery](https://orion-lost-city.teze3808.com/games/orion-mist/). Learn ordered search and discover binary search through higher/lower clues across three shores. Earn the Mist / 迷霧 sigil; eight new-question sets support replay and reset. Seven missions are playable; six remain planned. Tests: `node tests/mist.cjs`.
 
 
 ## The Lantern Circuit / 星燈迴路
-[Play](https://orion-lost-city.onrender.com/games/orion-circuits/) — physics through complete circuits, branch switches and a shared switch. Match three pictured lamp patterns for the Spark / 火花 sigil. Six randomized puzzle sets, bilingual hidden hints and a tablet workbench. Eight missions are now playable; six remain planned. `node tests/circuits.cjs` checks circuit truth tables independently, all variants, rewards and reset/storage behavior.
+[Play](https://orion-lost-city.teze3808.com/games/orion-circuits/) — physics through complete circuits, branch switches and a shared switch. Match three pictured lamp patterns for the Spark / 火花 sigil. Six randomized puzzle sets, bilingual hidden hints and a tablet workbench. Eight missions are now playable; six remain planned. `node tests/circuits.cjs` checks circuit truth tables independently, all variants, rewards and reset/storage behavior.
 
 All eight games use the top artwork for visible progress; the duplicate progress row has been removed from the visual layout.
 The Treasure Gate now shares the collection’s top artwork, compact story, teal/gold workbench and viewport-fitted tablet layout.
@@ -90,10 +90,10 @@ Play `games/orion-logic/`: test gems, compare bridge outcomes and discover AND, 
 `games/orion-water/` explores ice, liquid water and invisible water vapour through virtual warming/cooling. Earn the Transformation / 幻化 Sigil across three target forms. Includes six saved randomized journeys, bilingual play, realistic mountain-observatory art and an animated completion lesson. Ten missions are now playable. Test with `node tests/water.cjs`.
 
 ## September 30: The Crystal Express
-[Play the sorting mission](https://orion-lost-city.onrender.com/games/orion-sort/): tap two carriages to swap numbers into ascending or descending order. Three trains earn the Order / 秩序 Sigil. Bilingual, keyboard/touch friendly, six saved question sets and a completion explanation. Eleven missions are playable; four remain planned. Run `node tests/sort.cjs` for its behavioral checks.
+[Play the sorting mission](https://orion-lost-city.teze3808.com/games/orion-sort/): tap two carriages to swap numbers into ascending or descending order. Three trains earn the Order / 秩序 Sigil. Bilingual, keyboard/touch friendly, six saved question sets and a completion explanation. Eleven missions are playable; four remain planned. Run `node tests/sort.cjs` for its behavioral checks.
 
 ## October 1: The Prism Lantern Vault
-[Play the light-mixing mission](https://orion-lost-city.onrender.com/games/orion-light/): switch red, green and blue lanterns to match three glowing seals and earn the Radiance / 光華 Sigil. Six saved question sets, bilingual touch/keyboard controls and a completion explanation. Twelve missions playable, four planned. Test with `node tests/light.cjs`.
+[Play the light-mixing mission](https://orion-lost-city.teze3808.com/games/orion-light/): switch red, green and blue lanterns to match three glowing seals and earn the Radiance / 光華 Sigil. Six saved question sets, bilingual touch/keyboard controls and a completion explanation. Twelve missions playable, four planned. Test with `node tests/light.cjs`.
 
 ### The Gem Balance / 寶石天平室
 Play `games/orion-balance/`: test a mystery gem’s value with a live balance, then solve extra-block and equal-pair puzzles to collect the Balance / 平衡 sigil. Six reset variants, English/Traditional Chinese, touch/keyboard controls and a completion explanation. The hub now has thirteen playable missions and three planned stories.
@@ -101,8 +101,8 @@ Play `games/orion-balance/`: test a mystery gem’s value with a live balance, t
 ### The Sunstone Courtyard / 日影石庭
 Play `games/orion-shadows/`: move virtual sunlight around a pillar and raise/lower it to discover shadow direction and length. Match three outlines to earn the Sunshadow / 日影 sigil. Eight replay/reset sets, English/Traditional Chinese, original cinematic artwork, tablet controls and a completion explanation. The hub now offers fourteen playable missions and three planned stories.
 
-## Render hosting — 2026-10-03
-The public site is **Orion’s Lost City / Orion 的失落古城**, https://orion-lost-city.onrender.com/. Source remains `teze3808/orion-games`, branch `main`; the working copy remains `/Users/vincent/Documents/ChatGPT/HKBUAS/work/orion-games`. Render service `srv-db060c9srm7s73e7vsq0` publishes `dist` and runs every `tests/*.cjs` before deployment. Automatic deploys are enabled on commit. `render.yaml` records the matching configuration; the service was created directly, not as a linked Blueprint. `.github/workflows/ci.yml` provides checks only; the Pages publishing workflow has been removed. Future releases must verify Render deployment status and the live hub/game, not GitHub Pages. The daily 09:00 Asia/Hong_Kong automation is retained with the new publication destination. The user explicitly chose to start fresh on Render. Browser saves on the old GitHub origin are not imported or cleared; storage keys on Render stay stable.
+## Cloudflare Pages hosting
+[Orion’s Lost City / Orion 的失落古城](https://orion-lost-city.teze3808.com/) runs on Cloudflare Pages project `orion-lost-city`. Each push to `teze3808/orion-games` on `main` runs all `tests/*.cjs` before publishing `dist`. Verify the production commit and live hub and game on the custom domain. GitHub provides source and CI only. The new origin starts with a fresh collection by request. Keep the existing storage keys. Browser data from Render stays on that origin.
 
 ## Mission-map background — 2026-10-03
 The hub opens with the collection and mission cards, without the introductory hero panel or separate Treasure Gate call-to-action. Reuse the approved lost-city gate artwork as a full-viewport decorative background, with dark readable panels and responsive framing. Keep every available mission independently clickable and retain bilingual controls.
@@ -114,159 +114,159 @@ The mission title/count and sigil collection share one compact panel. Show all s
 Sigils are 44px icon buttons without permanent name labels. Hover, keyboard focus or tapping reveals the bilingual name, collection state, mission title and story in a tooltip. Hover/focus adds a soft glow and lift; reduced motion disables movement. Escape dismisses descriptions. Preserve gold/check-mark earned indicators and the header reset control.
 
 ## Clockwork Fox — 2026-10-04
-Play [The Clockwork Fox](https://orion-lost-city.onrender.com/games/orion-fox/): plan a route, add arrow commands and repeats, and watch a brass fox find three treasures. Learn sequencing, counted repetition and debugging; earn the Footprint / 足跡 sigil. Eight replay/reset sets, bilingual explanations, original cinematic garden art and tablet-friendly controls. Fifteen missions are now playable; two remain planned.
+Play [The Clockwork Fox](https://orion-lost-city.teze3808.com/games/orion-fox/): plan a route, add arrow commands and repeats, and watch a brass fox find three treasures. Learn sequencing, counted repetition and debugging; earn the Footprint / 足跡 sigil. Eight replay/reset sets, bilingual explanations, original cinematic garden art and tablet-friendly controls. Fifteen missions are now playable; two remain planned.
 
 ## Gearkeeper’s Vault — 2026-10-05
-[Play the Gearkeeper’s Vault](https://orion-lost-city.onrender.com/games/orion-gears/). Swap output wheels and add a middle gear to learn how gears change direction and speed. Restore three seals to collect the Motion / 傳動 sigil. Includes six replay/reset sets, bilingual hints and completion explanation, original cinematic workshop art and tablet-friendly controls. Sixteen missions are playable; two remain planned.
+[Play the Gearkeeper’s Vault](https://orion-lost-city.teze3808.com/games/orion-gears/). Swap output wheels and add a middle gear to learn how gears change direction and speed. Restore three seals to collect the Motion / 傳動 sigil. Includes six replay/reset sets, bilingual hints and completion explanation, original cinematic workshop art and tablet-friendly controls. Sixteen missions are playable; two remain planned.
 
-- [The Broken Star Signal — parity and error detection](https://orion-lost-city.onrender.com/games/orion-signal/)
+- [The Broken Star Signal — parity and error detection](https://orion-lost-city.teze3808.com/games/orion-signal/)
 
 Seventeen missions are playable. The signal mission tests one-bit and two-bit changes, earns the Star Speech Sigil, and includes eight reset/replay sets and bilingual completion discoveries. Run `node tests/signal.cjs` for all 256 flip masks and reward/persistence checks.
 
-- [The Living Tapestry — food chains and energy flow](https://orion-lost-city.onrender.com/games/orion-foodchains/)
+- [The Living Tapestry — food chains and energy flow](https://orion-lost-city.teze3808.com/games/orion-foodchains/)
 
 Eighteen missions are playable. Restore three habitat chains to earn the Connection Sigil. Six replay/reset journeys retain existing collection data. Run `node tests/foodchains.cjs` for 2,160 ordered selections and persistence/translation checks.
 
-2026-10-08: [The Heart of the Labyrinth](https://orion-lost-city.onrender.com/games/orion-maze/) teaches weighted shortest paths through three tap-to-trace treasure maps. Earn the Wisdom Sigil by finding a least-energy route on each map. English/Traditional Chinese, six reset/replay sets, undo, hidden clues and a completion explanation. The collection now has 19 playable missions; the initial roadmap is complete.
+2026-10-08: [The Heart of the Labyrinth](https://orion-lost-city.teze3808.com/games/orion-maze/) teaches weighted shortest paths through three tap-to-trace treasure maps. Earn the Wisdom Sigil by finding a least-energy route on each map. English/Traditional Chinese, six reset/replay sets, undo, hidden clues and a completion explanation. The collection now has 19 playable missions; the initial roadmap is complete.
 
-2026-10-09: [The Sunken Harbour](https://orion-lost-city.onrender.com/games/orion-buoyancy/) teaches average density and floating with three sealed-capsule experiments. Earn the Afloat / 浮航 Sigil. Six reset/replay sets, English/Traditional Chinese, hidden hints and an animated completion lesson.
+2026-10-09: [The Sunken Harbour](https://orion-lost-city.teze3808.com/games/orion-buoyancy/) teaches average density and floating with three sealed-capsule experiments. Earn the Afloat / 浮航 Sigil. Six reset/replay sets, English/Traditional Chinese, hidden hints and an animated completion lesson.
 
-2026-10-10: [The Nectar Courier](https://orion-lost-city.onrender.com/games/orion-pollination/) teaches pollen transfer from anther to stigma and compatibility in a simplified apple orchard. Three flower seals earn Blossom / 花信; six replay/reset journeys, bilingual hints and a completion lesson.
+2026-10-10: [The Nectar Courier](https://orion-lost-city.teze3808.com/games/orion-pollination/) teaches pollen transfer from anther to stigma and compatibility in a simplified apple orchard. Three flower seals earn Blossom / 花信; six replay/reset journeys, bilingual hints and a completion lesson.
 
-2026-10-11: [The Mosaic Treasury](https://orion-lost-city.onrender.com/games/orion-fractions/) explores equivalent fractions through equal-area tile puzzles. Earn Unity / 合一 after three seals, including two distinct final representations. Six bilingual reset/replay journeys, hidden hints and a completion lesson.
+2026-10-11: [The Mosaic Treasury](https://orion-lost-city.teze3808.com/games/orion-fractions/) explores equivalent fractions through equal-area tile puzzles. Earn Unity / 合一 after three seals, including two distinct final representations. Six bilingual reset/replay journeys, hidden hints and a completion lesson.
 
-- [The Moonkeeper’s Observatory — Moon phases](https://orion-lost-city.onrender.com/games/orion-moonphases/)
+- [The Moonkeeper’s Observatory — Moon phases](https://orion-lost-city.teze3808.com/games/orion-moonphases/)
 
 Drag the Moon or use keyboard controls to match three Earth-view phases. Eight saved journeys; run `node tests/moonphases.cjs`.
 
-- [The Sky Crane — pulleys and force–distance trade-off](https://orion-lost-city.onrender.com/games/orion-pulleys/)
+- [The Sky Crane — pulleys and force–distance trade-off](https://orion-lost-city.teze3808.com/games/orion-pulleys/)
 
 Choose a pulley arrangement and drag the rope or use the keyboard slider. Six saved journeys; run `node tests/pulleys.cjs`.
 
-2026-10-16: [The Fossil Staircase](https://orion-lost-city.onrender.com/games/orion-strata/) teaches relative order in undisturbed rock layers. Drag or use arrows to arrange cards and place a story-event marker. Three columns earn Deep Time / 遠古. Six bilingual saved journeys; `node tests/strata.cjs`.
+2026-10-16: [The Fossil Staircase](https://orion-lost-city.teze3808.com/games/orion-strata/) teaches relative order in undisturbed rock layers. Drag or use arrows to arrange cards and place a story-event marker. Three columns earn Deep Time / 遠古. Six bilingual saved journeys; `node tests/strata.cjs`.
 
-2026-10-17: [The Chance Compass](https://orion-lost-city.onrender.com/games/orion-probability/) teaches theoretical probability and random outcomes. Build three bags and investigate draws with replacement to earn Possibility / 可能. Six saved bilingual journeys; `node tests/probability.cjs`.
+2026-10-17: [The Chance Compass](https://orion-lost-city.teze3808.com/games/orion-probability/) teaches theoretical probability and random outcomes. Build three bags and investigate draws with replacement to earn Possibility / 可能. Six saved bilingual journeys; `node tests/probability.cjs`.
 
-2026-10-18: [The Winter Lantern](https://orion-lost-city.onrender.com/games/orion-insulation/) teaches insulation and fair comparisons. Compare jackets and thickness, then meet a warmth target to earn Warmth / 暖光. Six saved bilingual journeys; `node tests/insulation.cjs`. All ten second-expedition missions are now playable; daily expansion continues.
+2026-10-18: [The Winter Lantern](https://orion-lost-city.teze3808.com/games/orion-insulation/) teaches insulation and fair comparisons. Compare jackets and thickness, then meet a warmth target to earn Warmth / 暖光. Six saved bilingual journeys; `node tests/insulation.cjs`. All ten second-expedition missions are now playable; daily expansion continues.
 
-2026-10-19: [The Mirror Garden](https://orion-lost-city.onrender.com/games/orion-reflection/) teaches reflection across vertical, horizontal and diagonal lines. Place matching gems in three gardens to earn Twinlight / 雙光. Six saved bilingual sets; `node tests/reflection.cjs`.
+2026-10-19: [The Mirror Garden](https://orion-lost-city.teze3808.com/games/orion-reflection/) teaches reflection across vertical, horizontal and diagonal lines. Place matching gems in three gardens to earn Twinlight / 雙光. Six saved bilingual sets; `node tests/reflection.cjs`.
 
-2026-10-20: [The Star Post](https://orion-lost-city.onrender.com/games/orion-packets/) teaches reliable message reconstruction. Three deliveries earn Delivery / 傳訊. Six bilingual saved sets; `node tests/packets.cjs`.
+2026-10-20: [The Star Post](https://orion-lost-city.teze3808.com/games/orion-packets/) teaches reliable message reconstruction. Three deliveries earn Delivery / 傳訊. Six bilingual saved sets; `node tests/packets.cjs`.
 
 
-- [The Atom Treasury / 原子寶庫](https://orion-lost-city.onrender.com/games/orion-atoms/) — conservation of atoms through molecule tiles.
+- [The Atom Treasury / 原子寶庫](https://orion-lost-city.teze3808.com/games/orion-atoms/) — conservation of atoms through molecule tiles.
 
 
 ### The Moonwing Archive / 月翼檔案館
-[Play the identification-key mission](https://orion-lost-city.onrender.com/games/orion-keys/). Observe three fictional beetles, follow branching feature choices, and earn the Insight / 明察 Sigil. Includes English/Traditional Chinese, touch/keyboard controls, six reset/replay journeys and an animated completion explanation.
+[Play the identification-key mission](https://orion-lost-city.teze3808.com/games/orion-keys/). Observe three fictional beetles, follow branching feature choices, and earn the Insight / 明察 Sigil. Includes English/Traditional Chinese, touch/keyboard controls, six reset/replay journeys and an animated completion explanation.
 
 
 ### The Garden of Measures / 量度花園
-[Play the area and perimeter mission](https://orion-lost-city.onrender.com/games/orion-measures/). Shape three gardens, compare soil area and fencing, and earn the Measure / 量度 Sigil. Both languages, six journeys and animated completion discovery.
+[Play the area and perimeter mission](https://orion-lost-city.teze3808.com/games/orion-measures/). Shape three gardens, compare soil area and fencing, and earn the Measure / 量度 Sigil. Both languages, six journeys and animated completion discovery.
 
 
 ### The Magnet Ferry / 磁石渡船
-[Play the magnetic-poles mission](https://orion-lost-city.onrender.com/games/orion-magnets/). Test attraction and repulsion, identify a hidden pole from two observations, and earn the Compass / 磁向 Sigil. Six journeys, both languages and a completion lesson.
+[Play the magnetic-poles mission](https://orion-lost-city.teze3808.com/games/orion-magnets/). Test attraction and repulsion, identify a hidden pole from two observations, and earn the Compass / 磁向 Sigil. Six journeys, both languages and a completion lesson.
 
 
 ### Star Map Vault / 星圖寶庫 — 2026-10-26
-36 playable missions. Learn ordered coordinates and displacement by moving a blue marker through three maps. Earn the Wayfinder / 尋路 Sigil. Six reset/replay sets, English/Traditional Chinese, hidden clues and completion discovery. [Play](https://orion-lost-city.onrender.com/games/orion-coordinates/).
+36 playable missions. Learn ordered coordinates and displacement by moving a blue marker through three maps. Earn the Wayfinder / 尋路 Sigil. Six reset/replay sets, English/Traditional Chinese, hidden clues and completion discovery. [Play](https://orion-lost-city.teze3808.com/games/orion-coordinates/).
 
 
 ### Cloud Cargo Vault / 雲端貨倉 — 2026-10-27
-37 playable missions. Learn stacks and last-in-first-out by loading and unloading treasure crates in three batches. Earn Skyhold / 雲藏. Six saved replay/reset journeys, English/Traditional Chinese and completion discovery. [Play](https://orion-lost-city.onrender.com/games/orion-stack/).
+37 playable missions. Learn stacks and last-in-first-out by loading and unloading treasure crates in three batches. Earn Skyhold / 雲藏. Six saved replay/reset journeys, English/Traditional Chinese and completion discovery. [Play](https://orion-lost-city.teze3808.com/games/orion-stack/).
 
 
 ### The Colour Spring / 彩泉秘境 — 2026-10-28
-38 playable missions. Explore concentration, dilution and equal-ratio mixtures with two illustrated vessels. Earn Tint / 彩泉. Six saved journeys, English/Traditional Chinese and completion discovery. [Play](https://orion-lost-city.onrender.com/games/orion-dilution/).
+38 playable missions. Explore concentration, dilution and equal-ratio mixtures with two illustrated vessels. Earn Tint / 彩泉. Six saved journeys, English/Traditional Chinese and completion discovery. [Play](https://orion-lost-city.teze3808.com/games/orion-dilution/).
 
 
 ### The Echo Cavern / 回音洞窟 — 2026-10-29
-39 playable missions. Match recorded echoes by estimating cave-wall distances, discover the sound’s round trip, and earn Resonance / 鳴響. Six saved journeys, English/Traditional Chinese and an illustrated completion lesson. [Play](https://orion-lost-city.onrender.com/games/orion-echo/).
+39 playable missions. Match recorded echoes by estimating cave-wall distances, discover the sound’s round trip, and earn Resonance / 鳴響. Six saved journeys, English/Traditional Chinese and an illustrated completion lesson. [Play](https://orion-lost-city.teze3808.com/games/orion-echo/).
 
-- [The Butterfly Conservatory — butterfly life cycle](https://orion-lost-city.onrender.com/games/orion-butterfly/) (2026-10-30). The collection now has 40 playable missions.
+- [The Butterfly Conservatory — butterfly life cycle](https://orion-lost-city.teze3808.com/games/orion-butterfly/) (2026-10-30). The collection now has 40 playable missions.
 
-- [The Ramp Treasury — inclined planes](https://orion-lost-city.onrender.com/games/orion-ramp/) (2026-10-31). The collection now has 41 playable missions.
+- [The Ramp Treasury — inclined planes](https://orion-lost-city.teze3808.com/games/orion-ramp/) (2026-10-31). The collection now has 41 playable missions.
 
-- [The Gem Caravans — greatest common factor](https://orion-lost-city.onrender.com/games/orion-caravan/) (2026-11-01). The collection now has 42 playable missions.
+- [The Gem Caravans — greatest common factor](https://orion-lost-city.teze3808.com/games/orion-caravan/) (2026-11-01). The collection now has 42 playable missions.
 
-- 2026-11-02: [The Twin Lantern Vault / 雙燈寶庫](https://orion-lost-city.onrender.com/games/orion-xor/) — computing: XOR, four touch switches, six saved journeys and the Switchlight Sigil. 43 playable missions.
+- 2026-11-02: [The Twin Lantern Vault / 雙燈寶庫](https://orion-lost-city.teze3808.com/games/orion-xor/) — computing: XOR, four touch switches, six saved journeys and the Switchlight Sigil. 43 playable missions.
 
-- 2026-11-03: [The Inkkeeper’s Archive / 墨守者檔案館](https://orion-lost-city.onrender.com/games/orion-ink/) — chemistry: paper chromatography, dye comparison, six saved journeys and the Spectrum Sigil. 44 playable missions.
+- 2026-11-03: [The Inkkeeper’s Archive / 墨守者檔案館](https://orion-lost-city.teze3808.com/games/orion-ink/) — chemistry: paper chromatography, dye comparison, six saved journeys and the Spectrum Sigil. 44 playable missions.
 
-- [The Dawn Observatory / 黎明天文臺](https://orion-lost-city.onrender.com/games/orion-dawn/) — Earth rotation and day/night.
-- [The Walled Garden / 圍牆花園](https://orion-lost-city.onrender.com/games/orion-garden/) — reshape a fixed fence to plant a target area.
+- [The Dawn Observatory / 黎明天文臺](https://orion-lost-city.teze3808.com/games/orion-dawn/) — Earth rotation and day/night.
+- [The Walled Garden / 圍牆花園](https://orion-lost-city.teze3808.com/games/orion-garden/) — reshape a fixed fence to plant a target area.
 
-- [The Lantern Ferry / 燈火渡輪](https://orion-lost-city.onrender.com/games/orion-queue/) — first-in, first-out queues.
+- [The Lantern Ferry / 燈火渡輪](https://orion-lost-city.teze3808.com/games/orion-queue/) — first-in, first-out queues.
 
-- [The Springkeeper’s Gate / 彈簧守護者之門](https://orion-lost-city.onrender.com/games/orion-springs/) — pulling force, spring extension and stiffness.
+- [The Springkeeper’s Gate / 彈簧守護者之門](https://orion-lost-city.teze3808.com/games/orion-springs/) — pulling force, spring extension and stiffness.
 
-- [The Prime Gem Archive / 質數寶石檔案館](https://orion-lost-city.onrender.com/games/orion-primes/) — discover primes and factors by arranging gemstones.
+- [The Prime Gem Archive / 質數寶石檔案館](https://orion-lost-city.teze3808.com/games/orion-primes/) — discover primes and factors by arranging gemstones.
 
-- [The Pea Keeper’s Conservatory / 豌豆守護者的溫室](https://orion-lost-city.onrender.com/games/orion-inheritance/) — combine parent alleles and discover inheritance possibilities.
+- [The Pea Keeper’s Conservatory / 豌豆守護者的溫室](https://orion-lost-city.teze3808.com/games/orion-inheritance/) — combine parent alleles and discover inheritance possibilities.
 
-- [The Indicator Lantern Lab / 指示燈籠實驗室](https://orion-lost-city.onrender.com/games/orion-ph/) — test fictional samples and compare pH readings. 51 playable missions.
+- [The Indicator Lantern Lab / 指示燈籠實驗室](https://orion-lost-city.teze3808.com/games/orion-ph/) — test fictional samples and compare pH readings. 51 playable missions.
 
-- [The Harbour Bell Tower / 海港雙鐘樓](https://orion-lost-city.onrender.com/games/orion-bells/) — explore common multiples with two clockwork bells.
+- [The Harbour Bell Tower / 海港雙鐘樓](https://orion-lost-city.teze3808.com/games/orion-bells/) — explore common multiples with two clockwork bells.
 
-- [The Pixelwright’s Workshop / 像素工坊](https://orion-lost-city.onrender.com/games/orion-pixels/) — decode, repair and encode a tiny two-colour image.
+- [The Pixelwright’s Workshop / 像素工坊](https://orion-lost-city.teze3808.com/games/orion-pixels/) — decode, repair and encode a tiny two-colour image.
 
-- [The Mountain Map Room / 山徑藏圖室](https://orion-lost-city.onrender.com/games/orion-mapscale/) — measure three mountain routes using a map scale.
+- [The Mountain Map Room / 山徑藏圖室](https://orion-lost-city.teze3808.com/games/orion-mapscale/) — measure three mountain routes using a map scale.
 
-- [The Tidekeeper’s Archive / 潮汐守護者的檔案館](https://orion-lost-city.onrender.com/games/orion-median/) — put water levels in order and find the median.
+- [The Tidekeeper’s Archive / 潮汐守護者的檔案館](https://orion-lost-city.teze3808.com/games/orion-median/) — put water levels in order and find the median.
 
-- [The Sandstone Vault / 砂岩密庫](https://orion-lost-city.onrender.com/games/orion-pressure/) — spread a fixed force over different contact areas.
+- [The Sandstone Vault / 砂岩密庫](https://orion-lost-city.teze3808.com/games/orion-pressure/) — spread a fixed force over different contact areas.
 
-- [The Helix Library / 螺旋藏書館](https://orion-lost-city.onrender.com/games/orion-dna/) — rebuild complementary DNA partners.
-
-
-- [The Molecule Cabinet / 分子秘櫃](https://orion-lost-city.onrender.com/games/orion-substances/) — classify three particle samples to earn Essence / 本質.
+- [The Helix Library / 螺旋藏書館](https://orion-lost-city.teze3808.com/games/orion-dna/) — rebuild complementary DNA partners.
 
 
-- [The Turning Mosaic Hall / 轉紋大廳](https://orion-lost-city.onrender.com/games/orion-rotation/) — explore quarter- and half-turns; earn Turnstone / 轉石.
+- [The Molecule Cabinet / 分子秘櫃](https://orion-lost-city.teze3808.com/games/orion-substances/) — classify three particle samples to earn Essence / 本質.
 
 
-- [The Lantern Clock Chamber / 擺燈鐘室](https://orion-lost-city.onrender.com/games/orion-pendulum/) — explore pendulum length and full-swing time; earn Timekeeper / 守時.
+- [The Turning Mosaic Hall / 轉紋大廳](https://orion-lost-city.teze3808.com/games/orion-rotation/) — explore quarter- and half-turns; earn Turnstone / 轉石.
 
 
-- [The Carry Lantern Vault / 進位燈寶庫](https://orion-lost-city.onrender.com/games/orion-carry/) — explore binary addition and carrying; earn Carrylight / 進光.
+- [The Lantern Clock Chamber / 擺燈鐘室](https://orion-lost-city.teze3808.com/games/orion-pendulum/) — explore pendulum length and full-swing time; earn Timekeeper / 守時.
 
 
-Playable: [The Rainpath Valley / 雨徑山谷](https://orion-lost-city.onrender.com/games/orion-runoff/) — downhill runoff, six saved map journeys, three reservoirs and the Flowtrail sigil.
+- [The Carry Lantern Vault / 進位燈寶庫](https://orion-lost-city.teze3808.com/games/orion-carry/) — explore binary addition and carrying; earn Carrylight / 進光.
 
 
-Playable: [The Atomkeeper’s Forge / 原子守護者的工坊](https://orion-lost-city.onrender.com/games/orion-reactions/) — balance three reaction tablets and collect Conservation / 守恆.
+Playable: [The Rainpath Valley / 雨徑山谷](https://orion-lost-city.teze3808.com/games/orion-runoff/) — downhill runoff, six saved map journeys, three reservoirs and the Flowtrail sigil.
 
 
-Playable: [The Star-Sail Loft / 星帆閣](https://orion-lost-city.onrender.com/games/orion-angles/) — restore three missing triangle angles and earn Starcorner / 星角.
+Playable: [The Atomkeeper’s Forge / 原子守護者的工坊](https://orion-lost-city.teze3808.com/games/orion-reactions/) — balance three reaction tablets and collect Conservation / 守恆.
 
 
-Playable: [The Mistglass Conservatory / 霧晶溫室](https://orion-lost-city.onrender.com/games/orion-diffusion/) — observe diffusion, distinguish net flow from equal exchange and earn Exchange / 交流.
+Playable: [The Star-Sail Loft / 星帆閣](https://orion-lost-city.teze3808.com/games/orion-angles/) — restore three missing triangle angles and earn Starcorner / 星角.
 
 
-Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-city.onrender.com/games/orion-dependencies/) — arrange prerequisite-respecting plans and earn Sequencecraft / 序巧.
+Playable: [The Mistglass Conservatory / 霧晶溫室](https://orion-lost-city.teze3808.com/games/orion-diffusion/) — observe diffusion, distinguish net flow from equal exchange and earn Exchange / 交流.
 
 
-2026-11-26: [The Starwind Courier / 星風信使](https://orion-lost-city.onrender.com/games/orion-speed/) — average speed, unequal journey segments and waiting time; six saved journeys and the Starwind / 星風 sigil.
+Playable: [The Clockwork Assembly Dock / 機巧裝配碼頭](https://orion-lost-city.teze3808.com/games/orion-dependencies/) — arrange prerequisite-respecting plans and earn Sequencecraft / 序巧.
 
 
-2026-11-27: [The Pearlkeeper’s Treasury / 珍珠守護者的寶庫](https://orion-lost-city.onrender.com/games/orion-mean/) — redistribute pearls to discover arithmetic mean; six saved journeys and the Pearlheart / 珠心 sigil.
+2026-11-26: [The Starwind Courier / 星風信使](https://orion-lost-city.teze3808.com/games/orion-speed/) — average speed, unequal journey segments and waiting time; six saved journeys and the Starwind / 星風 sigil.
 
-2026-11-28: [The Isotope Lantern Archive / 同位素燈檔案館](https://orion-lost-city.onrender.com/games/orion-isotopes/) — compare proton and neutron counts to identify isotopes; six saved journeys and the Kinship / 同源 sigil.
 
-2026-11-29: [The Hydraulic Gatehouse / 液壓閘樓](https://orion-lost-city.onrender.com/games/orion-hydraulics/) — hydraulic pressure, piston area and force–distance trade-off; six saved journeys and the Waterlift / 水舉 sigil.
+2026-11-27: [The Pearlkeeper’s Treasury / 珍珠守護者的寶庫](https://orion-lost-city.teze3808.com/games/orion-mean/) — redistribute pearls to discover arithmetic mean; six saved journeys and the Pearlheart / 珠心 sigil.
 
-- [The Twin Garden Ledger / 雙園名冊](https://orion-lost-city.onrender.com/games/orion-sets/) — compare plant lists to discover intersection, union and difference; earn the Commonleaf / 共葉 sigil.
+2026-11-28: [The Isotope Lantern Archive / 同位素燈檔案館](https://orion-lost-city.teze3808.com/games/orion-isotopes/) — compare proton and neutron counts to identify isotopes; six saved journeys and the Kinship / 同源 sigil.
 
-- [The Starlight Archive / 星光檔案館](https://orion-lost-city.onrender.com/games/orion-spectra/) — match absorption and emission line positions to earn the Lightprint / 光紋 sigil.
+2026-11-29: [The Hydraulic Gatehouse / 液壓閘樓](https://orion-lost-city.teze3808.com/games/orion-hydraulics/) — hydraulic pressure, piston area and force–distance trade-off; six saved journeys and the Waterlift / 水舉 sigil.
 
-- [The Membrane Fountain / 薄膜泉庭](https://orion-lost-city.onrender.com/games/orion-osmosis/) — predict water movement across a membrane and earn the Waterpass / 透水 sigil.
+- [The Twin Garden Ledger / 雙園名冊](https://orion-lost-city.teze3808.com/games/orion-sets/) — compare plant lists to discover intersection, union and difference; earn the Commonleaf / 共葉 sigil.
 
-- [The Mosaic Courtyard / 拼磚庭院](https://orion-lost-city.onrender.com/games/orion-area/) — discover area and perimeter by resizing tiled courtyards; earn the Tilebound / 磚界 sigil.
+- [The Starlight Archive / 星光檔案館](https://orion-lost-city.teze3808.com/games/orion-spectra/) — match absorption and emission line positions to earn the Lightprint / 光紋 sigil.
 
-- [The Amber Cargo Vault / 琥珀貨艙](https://orion-lost-city.onrender.com/games/orion-density/) — compare mass and volume to match densities and earn the Ambermass / 琥衡 sigil.
+- [The Membrane Fountain / 薄膜泉庭](https://orion-lost-city.teze3808.com/games/orion-osmosis/) — predict water movement across a membrane and earn the Waterpass / 透水 sigil.
 
-- [The Ion Lantern Chamber / 離子燈室](https://orion-lost-city.onrender.com/games/orion-ions/) — adjust electron counts to discover neutral atoms and ion charges; earn the Chargeglow / 電輝 sigil.
+- [The Mosaic Courtyard / 拼磚庭院](https://orion-lost-city.teze3808.com/games/orion-area/) — discover area and perimeter by resizing tiled courtyards; earn the Tilebound / 磚界 sigil.
+
+- [The Amber Cargo Vault / 琥珀貨艙](https://orion-lost-city.teze3808.com/games/orion-density/) — compare mass and volume to match densities and earn the Ambermass / 琥衡 sigil.
+
+- [The Ion Lantern Chamber / 離子燈室](https://orion-lost-city.teze3808.com/games/orion-ions/) — adjust electron counts to discover neutral atoms and ion charges; earn the Chargeglow / 電輝 sigil.
 
 ## Twelve-Gate Observatory — 2026-12-06
 Mission/variant `modulo` (six saved journeys), sigil `returnstar` / Returnstar / 回星. Choose the final gate on a clockwise 0–11 ring. Three routes progress from no wrap to crossing zero, then two or more full circuits. Optional one-step walking provides evidence without automatically submitting an answer. All three correct destinations required. The ring represents cyclic addition, not astronomy or a real clock mechanism. Preserve bilingual hidden clues/discovery, saved non-repeating replay/reset and honest save recovery.

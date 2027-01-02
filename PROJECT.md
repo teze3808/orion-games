@@ -60,7 +60,7 @@ One buildless HTML/CSS/JavaScript repository; all public assets live in `dist/`.
 - `dist/shared/i18n.js`: shared language preference and translation helper.
 - `dist/shared/gate.png`: shared generated artwork.
 - `dist/games/orion-hash/`: hash mission HTML, JavaScript and CSS.
-- `render.yaml`: Render static-site configuration for the whole `dist` tree.
+- Cloudflare Pages uses the repository root and publishes `dist` after `for f in tests/*.cjs; do node "$f" || exit 1; done`.
 - `.github/workflows/ci.yml`: regression checks on pushes and pull requests; no hosting.
 
 ## Progress contract
@@ -76,9 +76,9 @@ Browser-local storage only, explicitly requested for collecting sigils. Key: `or
 
 ## Hosting and development
 Repository: https://github.com/teze3808/orion-games
-Primary public site: https://orion-lost-city.onrender.com/
+Primary public site: https://orion-lost-city.teze3808.com/
 Run: `python3 -m http.server 8765 --directory dist`.
-Render is the user-selected host; publish `dist` from `main` through the existing `orion-lost-city` static site. GitHub hosts source and CI only; GitHub Pages deployment is retired. There is no active Sites deployment. The former standalone hash repository is retired.
+Cloudflare Pages publishes `dist` from `main`. Keep GitHub Pages disabled.
 
 ## Scope and next work
 The hub and 104 missions are implemented, including The Cloud Palace Laboratory. The initial collection and all ten missions in the second expedition are complete. Future daily releases extend the story with new distinct ideas across subjects; roadmap completion does not stop releases. Unreleased plans remain documentation-only until playable and checked. Do not create accounts, paid features, leaderboards, or a backend without a new requirement.
@@ -86,7 +86,7 @@ The hub and 104 missions are implemented, including The Cloud Palace Laboratory.
 ## Repository structure
 `orion-games` owns the hub and every game as regular files. There are no submodules or separate game deployments. A normal clone gets the complete project. All edits are committed and pushed here.
 
-Hash game: https://orion-lost-city.onrender.com/games/orion-hash/
+Hash game: https://orion-lost-city.teze3808.com/games/orion-hash/
 The old hash commit history was merged into this repository before retiring its standalone repository. The storage keys remain unchanged. On 2026-10-03 the user chose a fresh collection on the new Render origin; old-origin saves are not transferred or erased.
 
 ## English and Traditional Chinese
@@ -232,8 +232,8 @@ Mission/variant `shadows`, sigil `sunshadow` / Sunshadow / 日影, route `games/
 Original built-in ImageGen courtyard artwork appears in the top progress scene and background. Tablet framing preserves the central pillar with a smaller sharp image over a dim atmospheric crop; phones show the wider scene. The experiment is left and the results right, with one visible progress display. Landscape overflow found during browser checks was fixed with compact controls and an optional clue popover. A shared bilingual completion overlay explains blocking light, opposite directions and shadow length. Science sources and model limits: SCIENCE.md; art prompt: ARTWORK.md.
 Validation: sixteen suites pass, including all 192 direction/height/trial combinations, eight journeys, bilingual state, wrong/invalid/retry paths, hidden hints, reward persistence/idempotency, reload/replay/full reset, corrupted storage and saving recovery. Browser checks verified wrong answer, hints, retry, keyboard slider, all three seals, both languages, completion explanation, saved hub sigil, whole-card navigation and replay persistence. Artwork and layout checked at 1024×768, 768×1024 and 390×844; tablet document height equals viewport height. Collection reset is covered by automated tests; the browser’s destructive reset confirmation remains unverified following the prior approval restriction. These are Chrome viewport checks, not physical iPad Safari tests.
 
-## Render hosting — 2026-10-03
-The public site is **Orion’s Lost City / Orion 的失落古城**, https://orion-lost-city.onrender.com/. Source remains `teze3808/orion-games`, branch `main`; the working copy remains `/Users/vincent/Documents/ChatGPT/HKBUAS/work/orion-games`. Render service `srv-db060c9srm7s73e7vsq0` publishes `dist` and runs every `tests/*.cjs` before deployment. Automatic deploys are enabled on commit. `render.yaml` records the matching configuration; the service was created directly, not as a linked Blueprint. `.github/workflows/ci.yml` provides checks only; the Pages publishing workflow has been removed. Future releases must verify Render deployment status and the live hub/game, not GitHub Pages. The daily 09:00 Asia/Hong_Kong automation is retained with the new publication destination. The user explicitly chose to start fresh on Render. Browser saves on the old GitHub origin are not imported or cleared; storage keys on Render stay stable.
+## Cloudflare Pages hosting
+[Orion’s Lost City / Orion 的失落古城](https://orion-lost-city.teze3808.com/) runs on Cloudflare Pages project `orion-lost-city`. Each push to `teze3808/orion-games` on `main` runs all `tests/*.cjs` before publishing `dist`. Verify the production commit and live hub and game on the custom domain. GitHub provides source and CI only. The new origin starts with a fresh collection by request. Keep the existing storage keys. Browser data from Render stays on that origin.
 
 ## Mission-map background — 2026-10-03
 The hub opens with the collection and mission cards, without the introductory hero panel or separate Treasure Gate call-to-action. Reuse the approved lost-city gate artwork as a full-viewport decorative background, with dark readable panels and responsive framing. Keep every available mission independently clickable and retain bilingual controls.

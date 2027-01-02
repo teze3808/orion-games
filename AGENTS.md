@@ -33,7 +33,7 @@ Read `PROJECT.md` before changing this project. These instructions apply to this
 ## Implementation
 - Use the static stack unless a requested capability requires more. No unnecessary frameworks or dependencies.
 - Mission definitions belong in `dist/missions.js`; derive collection and availability counts from the registry.
-- Keep public assets in `dist`; use relative paths so Render root hosting and local previews work.
+- Keep public assets in `dist`; use relative paths so Cloudflare Pages root hosting and local previews work.
 - Treat the registry as developer-authored data. If external/user content is introduced, render it safely rather than interpolating untrusted HTML.
 - Support keyboard, touch, visible focus, readable type, reduced motion, mobile widths, and accessible dialogs/status announcements.
 - Keep secrets and personal/school information out of the public repository. No telemetry or third-party account requirements.
@@ -44,14 +44,14 @@ Read `PROJECT.md` before changing this project. These instructions apply to this
 - Confirm hints begin hidden and only appear after explicit interaction.
 - Verify mission navigation and registry counts; do not add tests that merely mirror styling.
 - Update PROJECT.md and README.md when behavior, scope, storage, or deployment changes.
-- Render is the authorized host. Commit and push requested website updates to `main`; inspect the Render deployment before reporting the live update as complete. GitHub hosts the source repository and CI only. Do not re-enable GitHub Pages.
+- Cloudflare Pages is the authorized host. Commit and push requested website updates to `main`; inspect the Cloudflare Pages deployment before reporting the live update as complete. GitHub hosts the source repository and CI only. Do not re-enable GitHub Pages.
 - Never deploy to the legacy Sites host or change repository visibility without a user request.
 - Report what is playable versus planned, the live URL, and any material limitations accurately.
 
 ## Games in one repository
 - Store games under `dist/games/<topic-name>/` as ordinary tracked files; no submodules or separate game repositories.
 - Load shared language and progress helpers from `dist/shared/`; do not duplicate them.
-- Commit/push all changes in this master repository. One Pages workflow publishes the hub and games together.
+- Commit/push all changes in this master repository. Cloudflare Pages publishes the hub and games together.
 - Use relative links for game navigation and shared assets; hash gameplay is at `/orion-games/games/orion-hash/`.
 - Preserve the imported hash history and stable storage keys.
 
